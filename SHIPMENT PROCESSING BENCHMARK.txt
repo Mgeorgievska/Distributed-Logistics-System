@@ -1,0 +1,2503 @@
+SHIPMENT PROCESSING BENCHMARK
+Number of shipments: 20
+=================================
+
+=== SEQUENTIAL PROCESSING ===
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 501 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 511 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 505 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 512 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 512 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 507 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 510 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 512 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 512 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 513 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 513 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 514 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 507 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 515 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 515 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 511 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 502 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 511 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 512 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 511 ms
+Sequential processing finished in: 10222 ms
+
+=== PARALLEL PROCESSING ===
+Processed shipment by thread: pool-1-thread-4| Time: 513 ms
+Processed shipment by thread: pool-1-thread-12 | Time: 513 ms
+Processed shipment by thread: pool-1-thread-3| Time: 514 ms
+Processed shipment by thread: pool-1-thread-7| Time: 513 ms
+Processed shipment by thread: pool-1-thread-6| Time: 513 ms
+Processed shipment by thread: pool-1-thread-10 | Time: 513 ms
+Processed shipment by thread: pool-1-thread-2| Time: 514 ms
+Processed shipment by thread: pool-1-thread-8| Time: 513 ms
+Processed shipment by thread: pool-1-thread-5| Time: 513 ms
+Processed shipment by thread: pool-1-thread-1| Time: 514 ms
+Processed shipment by thread: pool-1-thread-9| Time: 513 ms
+Processed shipment by thread: pool-1-thread-11 | Time: 513 ms
+Processed shipment by thread: pool-1-thread-12 | Time: 501 ms
+Processed shipment by thread: pool-1-thread-4| Time: 501 ms
+Processed shipment by thread: pool-1-thread-10 | Time: 513 ms
+Processed shipment by thread: pool-1-thread-3| Time: 513 ms
+Processed shipment by thread: pool-1-thread-8| Time: 513 ms
+Processed shipment by thread: pool-1-thread-7| Time: 513 ms
+Processed shipment by thread: pool-1-thread-6| Time: 513 ms
+Processed shipment by thread: pool-1-thread-2| Time: 513 ms
+Parallel processing finished in: 1040 ms
+Threads used: 12
+
+=================================
+BENCHMARK FINISHED
+
+
+
+
+
+
+
+
+po trgnuvanje na thread.sleep(500)
+
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\consumer> mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java "-Dexec.mainClass=mk.finki.shipments.ProcessingBenchmark"
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:consumer >---------------------
+[INFO] Building consumer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ consumer ---
+=================================
+SHIPMENT PROCESSING BENCHMARK
+Number of shipments: 20
+=================================
+
+=== SEQUENTIAL PROCESSING ===
+Processed shipment: ID=1 | Route=TEST-1 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=35 ms
+Processed shipment: ID=2 | Route=TEST-2 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=3 | Route=TEST-3 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=4 | Route=TEST-4 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=5 | Route=TEST-5 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=6 | Route=TEST-6 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=7 | Route=TEST-7 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=8 | Route=TEST-8 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=9 | Route=TEST-9 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=10 | Route=TEST-10 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=11 | Route=TEST-11 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=12 | Route=TEST-12 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=13 | Route=TEST-13 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=14 | Route=TEST-14 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=15 | Route=TEST-15 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=16 | Route=TEST-16 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=17 | Route=TEST-17 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=1 ms
+Processed shipment: ID=18 | Route=TEST-18 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=19 | Route=TEST-19 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=20 | Route=TEST-20 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Sequential processing finished in: 164 ms
+
+=== PARALLEL PROCESSING ===
+Processed shipment: ID=6 | Route=TEST-6 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-6 | Time=0 ms
+Processed shipment: ID=4 | Route=TEST-4 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-4 | Time=0 ms
+Processed shipment: ID=2 | Route=TEST-2 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-2 | Time=0 ms
+Processed shipment: ID=13 | Route=TEST-13 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-6 | Time=0 ms
+Processed shipment: ID=12 | Route=TEST-12 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-12 | Time=0 ms
+Processed shipment: ID=1 | Route=TEST-1 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-1 | Time=0 ms
+Processed shipment: ID=17 | Route=TEST-17 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-12 | Time=0 ms
+Processed shipment: ID=16 | Route=TEST-16 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-6 | Time=0 ms
+Processed shipment: ID=15 | Route=TEST-15 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-2 | Time=0 ms
+Processed shipment: ID=10 | Route=TEST-10 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-10 | Time=0 ms
+Processed shipment: ID=11 | Route=TEST-11 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-11 | Time=0 ms
+Processed shipment: ID=14 | Route=TEST-14 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-4 | Time=0 ms
+Processed shipment: ID=3 | Route=TEST-3 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-3 | Time=0 ms
+Processed shipment: ID=9 | Route=TEST-9 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-9 | Time=0 ms
+Processed shipment: ID=8 | Route=TEST-8 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-8 | Time=0 ms
+Processed shipment: ID=7 | Route=TEST-7 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-7 | Time=1 ms
+Processed shipment: ID=5 | Route=TEST-5 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-5 | Time=0 ms
+Processed shipment: ID=20 | Route=TEST-20 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-6 | Time=1 ms
+Processed shipment: ID=19 | Route=TEST-19 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-12 | Time=0 ms
+Processed shipment: ID=18 | Route=TEST-18 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-1 | Time=0 ms
+Parallel processing finished in: 10 ms
+Threads used: 12
+
+=================================
+BENCHMARK FINISHED
+=================================
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.596 s
+[INFO] Finished at: 2026-08-22T22:34:58+02:00
+[INFO] ------------------------------------------------------------------------
+
+
+first end-to-end
+
+PRODUCER
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\producer> mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java "-Dexec.mainClass=mk.finki.shipments.ShipmentProducer"
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for mk.finki.shipments:producer:jar:1.0-SNAPSHOT
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.apache.kafka:kafka-clients:jar -> duplicate declaration of version 3.9.0 @line 41, column 21
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: com.fasterxml.jackson.core:jackson-databind:jar -> duplicate declaration of version 2.18.2 @ line 47, column 13
+[WARNING] 
+[WARNING] It is highly recommended to fixthese problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:producer >---------------------
+[INFO] Building producer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ producer ---
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Sent shipment: 1001
+Sent shipment: 1002
+Sent shipment: 1003
+Sent shipment: 1004
+Sent shipment: 1005
+Sent shipment: 1006
+Sent shipment: 1007
+Sent shipment: 1008
+Sent shipment: 1009
+Sent shipment: 1010
+All shipments sent successfully.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.771 s
+[INFO] Finished at: 2026-08-22T22:49:52+02:00
+[INFO] ------------------------------------------------------------------------
+
+CONSUMER
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\consumer> mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java "-Dexec.mainClass=mk.finki.shipments.ShipmentConsumer"
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:consumer >---------------------
+[INFO] Building consumer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ consumer ---
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+=================================
+SHIPMENT KAFKA CONSUMER
+=================================
+Waiting for shipments...
+Received shipment from Kafka:
+Partition: 2
+Offset: 7
+Key: MK-SK-001
+---------------------------------
+Received shipment from Kafka:
+Partition: 2
+Offset: 8
+Key: MK-HR-005
+---------------------------------
+Received shipment from Kafka:
+Partition: 2
+Offset: 9
+Key: MK-HU-010
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 6
+Key: MK-GR-002
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 7
+Key: MK-RS-003
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 8
+Key: MK-AL-007
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 8
+Key: DE-MK-004
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 9
+Key: MK-BG-006
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 10
+Key: IT-MK-008
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 11
+Key: MK-AT-009
+---------------------------------
+Shipments received in this batch: 10
+
+=== PARALLEL PROCESSING ===
+Processed shipment: ID=1003 | Route=MK-RS-003 | Skopje -> Nis | Weight=710.0 kg | Status=IN_TRANSIT | Valid=true | Score=781.0 | Thread=pool-1-thread-5 | Time=127 ms
+Processed shipment: ID=1005 | Route=MK-HR-005 | Skopje -> Zagreb | Weight=450.0 kg | Status=IN_TRANSIT | Valid=true | Score=495.0 | Thread=pool-1-thread-2 | Time=128 ms
+Processed shipment: ID=1006 | Route=MK-BG-006 | Skopje -> Sofia | Weight=680.0 kg | Status=CREATED | Valid=true | Score=680.0 | Thread=pool-1-thread-8 | Time=127 ms
+Processed shipment: ID=1007 | Route=MK-AL-007 | Skopje -> Tirana | Weight=390.0 kg | Status=DELIVERED | Valid=true | Score=312.0 | Thread=pool-1-thread-6 | Time=128 ms
+Processed shipment: ID=1002 | Route=MK-GR-002 | Skopje -> Thessaloniki | Weight=340.0 kg | Status=CREATED | Valid=true | Score=340.0 | Thread=pool-1-thread-4 | Time=127 ms
+Processed shipment: ID=1001 | Route=MK-SK-001 | Skopje -> Belgrade | Weight=520.0 kg | Status=CREATED | Valid=true | Score=520.0 | Thread=pool-1-thread-1 | Time=127 ms
+Processed shipment: ID=1009 | Route=MK-AT-009 | Skopje -> Vienna | Weight=1100.0 kg | Status=CREATED | Valid=true | Score=1100.0 | Thread=pool-1-thread-10 | Time=128 ms
+Processed shipment: ID=1004 | Route=DE-MK-004 | Berlin -> Skopje | Weight=1200.0 kg | Status=CREATED | Valid=true | Score=1200.0 | Thread=pool-1-thread-7 | Time=127 ms
+Processed shipment: ID=1008 | Route=IT-MK-008 | Milan -> Skopje | Weight=950.0 kg | Status=IN_TRANSIT | Valid=true | Score=1045.0 | Thread=pool-1-thread-9 | Time=127 ms
+Processed shipment: ID=1010 | Route=MK-HU-010 | Skopje -> Budapest | Weight=870.0 kg | Status=CREATED | Valid=true | Score=870.0 | Thread=pool-1-thread-3 | Time=127 ms
+Parallel processing finished in: 559 ms
+Threads used: 12
+
+
+PRV SS OD CHAT 
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\producer> mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java "-Dexec.mainClass=mk.finki.shipments.ShipmentProducer"
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for mk.finki.shipments:producer:jar:1.0-SNAPSHOT
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.apache.kafka:kafka-clients:jar -> duplicate declaration of version 3.9.0 @ line 41, column 21
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: com.fasterxml.jackson.core:jackson-databind:jar -> duplicate declaration of version 2.18.2 @ line 47, column 13
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:producer >---------------------
+[INFO] Building producer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ producer ---
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Sent shipment: 1001
+Sent shipment: 1002
+Sent shipment: 1003
+Sent shipment: 1004
+Sent shipment: 1005
+Sent shipment: 1006
+Sent shipment: 1007
+Sent shipment: 1008
+Sent shipment: 1009
+Sent shipment: 1010
+All shipments sent successfully.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.857 s
+[INFO] Finished at: 2026-08-22T22:56:51+02:00
+[INFO] ------------------------------------------------------------------------
+
+
+ | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=163 | Route=TEST-163 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=5 ms
+Processed shipment: ID=164 | Route=TEST-164 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=5 ms
+Processed shipment: ID=165 | Route=TEST-165 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=166 | Route=TEST-166 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=5 ms
+Processed shipment: ID=167 | Route=TEST-167 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=168 | Route=TEST-168 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=5 ms
+Processed shipment: ID=169 | Route=TEST-169 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=170 | Route=TEST-170 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=5 ms
+Processed shipment: ID=171 | Route=TEST-171 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=172 | Route=TEST-172 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=2 ms
+Processed shipment: ID=173 | Route=TEST-173 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=174 | Route=TEST-174 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=175 | Route=TEST-175 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=2 ms
+Processed shipment: ID=176 | Route=TEST-176 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=177 | Route=TEST-177 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=178 | Route=TEST-178 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=179 | Route=TEST-179 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=180 | Route=TEST-180 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=181 | Route=TEST-181 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=182 | Route=TEST-182 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=183 | Route=TEST-183 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=5 ms
+Processed shipment: ID=184 | Route=TEST-184 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=185 | Route=TEST-185 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=186 | Route=TEST-186 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=187 | Route=TEST-187 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=188 | Route=TEST-188 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=189 | Route=TEST-189 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=190 | Route=TEST-190 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=191 | Route=TEST-191 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=192 | Route=TEST-192 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=193 | Route=TEST-193 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=5 ms
+Processed shipment: ID=194 | Route=TEST-194 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=195 | Route=TEST-195 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=2 ms
+Processed shipment: ID=196 | Route=TEST-196 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=2 ms
+Processed shipment: ID=197 | Route=TEST-197 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=2 ms
+Processed shipment: ID=198 | Route=TEST-198 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=199 | Route=TEST-199 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=200 | Route=TEST-200 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Sequential processing finished in: 751 ms
+
+
+
+
+
+
+
+
+=== PARALLEL PROCESSING ===
+Processed shipment: ID=3 | Route=TEST-3 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=7 | Route=TEST-7 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=5 | Route=TEST-5 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=3 ms
+Processed shipment: ID=1 | Route=TEST-1 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=4 ms
+Processed shipment: ID=4 | Route=TEST-4 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=4 ms
+Processed shipment: ID=2 | Route=TEST-2 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=4 ms
+Processed shipment: ID=6 | Route=TEST-6 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=5 ms
+Processed shipment: ID=8 | Route=TEST-8 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=4 ms
+Processed shipment: ID=9 | Route=TEST-9 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=4 ms
+Processed shipment: ID=10 | Route=TEST-10 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=14 | Route=TEST-14 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=4 ms
+Processed shipment: ID=16 | Route=TEST-16 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=21 | Route=TEST-21 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=12 | Route=TEST-12 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=4 ms
+Processed shipment: ID=11 | Route=TEST-11 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=7 ms
+Processed shipment: ID=20 | Route=TEST-20 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=4 ms
+Processed shipment: ID=13 | Route=TEST-13 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=6 ms
+Processed shipment: ID=15 | Route=TEST-15 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=4 ms
+Processed shipment: ID=17 | Route=TEST-17 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=4 ms
+Processed shipment: ID=18 | Route=TEST-18 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=3 ms
+Processed shipment: ID=25 | Route=TEST-25 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=24 | Route=TEST-24 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=19 | Route=TEST-19 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=4 ms
+Processed shipment: ID=22 | Route=TEST-22 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=23 | Route=TEST-23 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=2 ms
+Processed shipment: ID=33 | Route=TEST-33 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=4 ms
+Processed shipment: ID=28 | Route=TEST-28 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=4 ms
+Processed shipment: ID=30 | Route=TEST-30 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=3 ms
+Processed shipment: ID=29 | Route=TEST-29 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=34 | Route=TEST-34 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=27 | Route=TEST-27 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=3 ms
+Processed shipment: ID=26 | Route=TEST-26 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=37 | Route=TEST-37 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=39 | Route=TEST-39 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=41 | Route=TEST-41 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=36 | Route=TEST-36 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=4 ms
+Processed shipment: ID=35 | Route=TEST-35 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=3 ms
+Processed shipment: ID=31 | Route=TEST-31 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=4 ms
+Processed shipment: ID=32 | Route=TEST-32 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=4 ms
+Processed shipment: ID=43 | Route=TEST-43 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=3 ms
+Processed shipment: ID=42 | Route=TEST-42 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=4 ms
+Processed shipment: ID=40 | Route=TEST-40 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=4 ms
+Processed shipment: ID=38 | Route=TEST-38 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=46 | Route=TEST-46 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=47 | Route=TEST-47 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=45 | Route=TEST-45 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=44 | Route=TEST-44 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=53 | Route=TEST-53 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=4 ms
+Processed shipment: ID=50 | Route=TEST-50 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=4 ms
+Processed shipment: ID=55 | Route=TEST-55 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=52 | Route=TEST-52 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=3 ms
+Processed shipment: ID=51 | Route=TEST-51 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=2 ms
+Processed shipment: ID=49 | Route=TEST-49 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=3 ms
+Processed shipment: ID=48 | Route=TEST-48 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=60 | Route=TEST-60 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=57 | Route=TEST-57 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=59 | Route=TEST-59 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=58 | Route=TEST-58 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=54 | Route=TEST-54 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=5 ms
+Processed shipment: ID=56 | Route=TEST-56 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=4 ms
+Processed shipment: ID=65 | Route=TEST-65 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=3 ms
+Processed shipment: ID=66 | Route=TEST-66 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=61 | Route=TEST-61 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=6 ms
+Processed shipment: ID=64 | Route=TEST-64 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=4 ms
+Processed shipment: ID=63 | Route=TEST-63 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=4 ms
+Processed shipment: ID=62 | Route=TEST-62 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=70 | Route=TEST-70 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=2 ms
+Processed shipment: ID=69 | Route=TEST-69 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=71 | Route=TEST-71 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=4 ms
+Processed shipment: ID=67 | Route=TEST-67 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=68 | Route=TEST-68 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=75 | Route=TEST-75 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=3 ms
+Processed shipment: ID=73 | Route=TEST-73 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=4 ms
+Processed shipment: ID=76 | Route=TEST-76 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=3 ms
+Processed shipment: ID=74 | Route=TEST-74 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=80 | Route=TEST-80 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=2 ms
+Processed shipment: ID=81 | Route=TEST-81 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=2 ms
+Processed shipment: ID=72 | Route=TEST-72 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=85 | Route=TEST-85 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=4 ms
+Processed shipment: ID=83 | Route=TEST-83 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=5 ms
+Processed shipment: ID=87 | Route=TEST-87 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=86 | Route=TEST-86 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=3 ms
+Processed shipment: ID=84 | Route=TEST-84 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=4 ms
+Processed shipment: ID=89 | Route=TEST-89 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=3 ms
+Processed shipment: ID=82 | Route=TEST-82 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=2 ms
+Processed shipment: ID=79 | Route=TEST-79 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=4 ms
+Processed shipment: ID=78 | Route=TEST-78 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=4 ms
+Processed shipment: ID=92 | Route=TEST-92 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=2 ms
+Processed shipment: ID=77 | Route=TEST-77 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=4 ms
+Processed shipment: ID=94 | Route=TEST-94 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=3 ms
+Processed shipment: ID=91 | Route=TEST-91 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=4 ms
+Processed shipment: ID=97 | Route=TEST-97 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=4 ms
+Processed shipment: ID=93 | Route=TEST-93 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=98 | Route=TEST-98 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=5 ms
+Processed shipment: ID=90 | Route=TEST-90 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=88 | Route=TEST-88 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=4 ms
+Processed shipment: ID=101 | Route=TEST-101 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=3 ms
+Processed shipment: ID=100 | Route=TEST-100 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=4 ms
+Processed shipment: ID=99 | Route=TEST-99 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=4 ms
+Processed shipment: ID=96 | Route=TEST-96 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=3 ms
+Processed shipment: ID=95 | Route=TEST-95 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=4 ms
+Processed shipment: ID=108 | Route=TEST-108 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=104 | Route=TEST-104 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=5 ms
+Processed shipment: ID=107 | Route=TEST-107 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=106 | Route=TEST-106 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=2 ms
+Processed shipment: ID=111 | Route=TEST-111 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=4 ms
+Processed shipment: ID=103 | Route=TEST-103 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=3 ms
+Processed shipment: ID=105 | Route=TEST-105 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=2 ms
+Processed shipment: ID=102 | Route=TEST-102 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=3 ms
+Processed shipment: ID=117 | Route=TEST-117 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=4 ms
+Processed shipment: ID=120 | Route=TEST-120 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=2 ms
+Processed shipment: ID=110 | Route=TEST-110 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=5 ms
+Processed shipment: ID=116 | Route=TEST-116 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=115 | Route=TEST-115 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=4 ms
+Processed shipment: ID=114 | Route=TEST-114 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=113 | Route=TEST-113 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=3 ms
+Processed shipment: ID=109 | Route=TEST-109 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=4 ms
+Processed shipment: ID=123 | Route=TEST-123 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=4 ms
+Processed shipment: ID=124 | Route=TEST-124 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=2 ms
+Processed shipment: ID=119 | Route=TEST-119 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=7 ms
+Processed shipment: ID=118 | Route=TEST-118 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=4 ms
+Processed shipment: ID=121 | Route=TEST-121 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=2 ms
+Processed shipment: ID=112 | Route=TEST-112 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=6 ms
+Processed shipment: ID=129 | Route=TEST-129 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=3 ms
+Processed shipment: ID=126 | Route=TEST-126 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=4 ms
+Processed shipment: ID=127 | Route=TEST-127 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=125 | Route=TEST-125 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=2 ms
+Processed shipment: ID=122 | Route=TEST-122 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=5 ms
+Processed shipment: ID=132 | Route=TEST-132 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=3 ms
+Processed shipment: ID=131 | Route=TEST-131 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=4 ms
+Processed shipment: ID=133 | Route=TEST-133 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=128 | Route=TEST-128 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=6 ms
+Processed shipment: ID=135 | Route=TEST-135 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=5 ms
+Processed shipment: ID=140 | Route=TEST-140 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=4 ms
+Processed shipment: ID=139 | Route=TEST-139 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=138 | Route=TEST-138 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=137 | Route=TEST-137 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=136 | Route=TEST-136 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=2 ms
+Processed shipment: ID=130 | Route=TEST-130 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=6 ms
+Processed shipment: ID=147 | Route=TEST-147 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=146 | Route=TEST-146 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=145 | Route=TEST-145 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=5 ms
+Processed shipment: ID=144 | Route=TEST-144 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=3 ms
+Processed shipment: ID=142 | Route=TEST-142 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=4 ms
+Processed shipment: ID=143 | Route=TEST-143 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=2 ms
+Processed shipment: ID=141 | Route=TEST-141 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=4 ms
+Processed shipment: ID=134 | Route=TEST-134 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=5 ms
+Processed shipment: ID=151 | Route=TEST-151 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=148 | Route=TEST-148 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=6 ms
+Processed shipment: ID=150 | Route=TEST-150 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=3 ms
+Processed shipment: ID=149 | Route=TEST-149 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=153 | Route=TEST-153 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=152 | Route=TEST-152 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=154 | Route=TEST-154 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=4 ms
+Processed shipment: ID=159 | Route=TEST-159 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=3 ms
+Processed shipment: ID=158 | Route=TEST-158 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=3 ms
+Processed shipment: ID=157 | Route=TEST-157 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=4 ms
+Processed shipment: ID=156 | Route=TEST-156 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=4 ms
+Processed shipment: ID=162 | Route=TEST-162 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=161 | Route=TEST-161 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=4 ms
+Processed shipment: ID=160 | Route=TEST-160 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=168 | Route=TEST-168 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=3 ms
+Processed shipment: ID=155 | Route=TEST-155 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=5 ms
+Processed shipment: ID=171 | Route=TEST-171 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=4 ms
+Processed shipment: ID=164 | Route=TEST-164 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=5 ms
+Processed shipment: ID=170 | Route=TEST-170 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=169 | Route=TEST-169 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=166 | Route=TEST-166 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=4 ms
+Processed shipment: ID=173 | Route=TEST-173 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=175 | Route=TEST-175 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=3 ms
+Processed shipment: ID=165 | Route=TEST-165 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=4 ms
+Processed shipment: ID=167 | Route=TEST-167 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=3 ms
+Processed shipment: ID=179 | Route=TEST-179 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=163 | Route=TEST-163 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=181 | Route=TEST-181 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=178 | Route=TEST-178 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=174 | Route=TEST-174 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=4 ms
+Processed shipment: ID=183 | Route=TEST-183 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=177 | Route=TEST-177 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=4 ms
+Processed shipment: ID=176 | Route=TEST-176 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=185 | Route=TEST-185 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=172 | Route=TEST-172 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=188 | Route=TEST-188 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=187 | Route=TEST-187 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=186 | Route=TEST-186 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=182 | Route=TEST-182 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=3 ms
+Processed shipment: ID=193 | Route=TEST-193 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=4 ms
+Processed shipment: ID=184 | Route=TEST-184 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=3 ms
+Processed shipment: ID=180 | Route=TEST-180 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=4 ms
+Processed shipment: ID=194 | Route=TEST-194 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=192 | Route=TEST-192 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=190 | Route=TEST-190 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=4 ms
+Processed shipment: ID=191 | Route=TEST-191 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=3 ms
+Processed shipment: ID=189 | Route=TEST-189 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=3 ms
+Processed shipment: ID=198 | Route=TEST-198 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=2 ms
+Processed shipment: ID=200 | Route=TEST-200 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=2 ms
+Processed shipment: ID=199 | Route=TEST-199 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=2 ms
+Processed shipment: ID=196 | Route=TEST-196 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=197 | Route=TEST-197 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=195 | Route=TEST-195 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Parallel processing finished in: 109 ms
+Threads used: 12
+
+----- RESULTS -----
+Shipments: 200
+Sequential time: 752 ms
+Parallel time: 109 ms
+Speedup: 6.90x
+Efficiency: 57.49%
+Threads: 12
+
+=================================
+BENCHMARK FINISHED
+=================================
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.550 s
+[INFO] Finished at: 2026-08-22T23:18:57+02:00
+[INFO] ------------------------------------------------------------------------
+
+PRODUCER DEL
+
+Sent shipment: 1001
+Sent shipment: 1002
+Sent shipment: 1003
+Sent shipment: 1004
+Sent shipment: 1005
+Sent shipment: 1006
+Sent shipment: 1007
+Sent shipment: 1008
+Sent shipment: 1009
+Sent shipment: 1010
+All shipments sent successfully.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.355 s
+[INFO] Finished at: 2026-08-22T23:27:16+02:00
+[INFO] ------------------------------------------------------------------------
+
+
+CONSUMER POSLE PRAKJANJE NA SHIPMENTS
+
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\consumer> mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java "-Dexec.mainClass=mk.finki.shipments.ShipmentConsumer"
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:consumer >---------------------
+[INFO] Building consumer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ consumer ---
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+=================================
+SHIPMENT KAFKA CONSUMER
+=================================
+Waiting for shipments...
+Received shipment from Kafka:
+Partition: 2
+Offset: 19
+Key: MK-SK-001
+---------------------------------
+Received shipment from Kafka:
+Partition: 2
+Offset: 20
+Key: MK-HR-005
+---------------------------------
+Received shipment from Kafka:
+Partition: 2
+Offset: 21
+Key: MK-HU-010
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 18
+Key: MK-GR-002
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 19
+Key: MK-RS-003
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 20
+Key: MK-AL-007
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 24
+Key: DE-MK-004
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 25
+Key: MK-BG-006
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 26
+Key: IT-MK-008
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 27
+Key: MK-AT-009
+---------------------------------
+Shipments received in this batch: 10
+
+=== PARALLEL PROCESSING ===
+Processed shipment: ID=1008 | Route=IT-MK-008 | Milan -> Skopje | Weight=950.0 kg | Status=IN_TRANSIT | Valid=true | Score=1045.0 | Thread=pool-1-thread-9 | Time=193 ms
+Processed shipment: ID=1007 | Route=MK-AL-007 | Skopje -> Tirana | Weight=390.0 kg | Status=DELIVERED | Valid=true | Score=312.0 | Thread=pool-1-thread-6 | Time=192 ms
+Processed shipment: ID=1010 | Route=MK-HU-010 | Skopje -> Budapest | Weight=870.0 kg | Status=CREATED | Valid=true | Score=870.0 | Thread=pool-1-thread-3 | Time=196 ms
+Processed shipment: ID=1003 | Route=MK-RS-003 | Skopje -> Nis | Weight=710.0 kg | Status=IN_TRANSIT | Valid=true | Score=781.0 | Thread=pool-1-thread-5 | Time=188 ms
+Processed shipment: ID=1009 | Route=MK-AT-009 | Skopje -> Vienna | Weight=1100.0 kg | Status=CREATED | Valid=true | Score=1100.0 | Thread=pool-1-thread-10 | Time=192 ms
+Processed shipment: ID=1001 | Route=MK-SK-001 | Skopje -> Belgrade | Weight=520.0 kg | Status=CREATED | Valid=true | Score=520.0 | Thread=pool-1-thread-1 | Time=192 ms
+Processed shipment: ID=1004 | Route=DE-MK-004 | Berlin -> Skopje | Weight=1200.0 kg | Status=CREATED | Valid=true | Score=1200.0 | Thread=pool-1-thread-7 | Time=192 ms
+Processed shipment: ID=1002 | Route=MK-GR-002 | Skopje -> Thessaloniki | Weight=340.0 kg | Status=CREATED | Valid=true | Score=340.0 | Thread=pool-1-thread-4 | Time=195 ms
+Processed shipment: ID=1005 | Route=MK-HR-005 | Skopje -> Zagreb | Weight=450.0 kg | Status=IN_TRANSIT | Valid=true | Score=495.0 | Thread=pool-1-thread-2 | Time=188 ms
+Processed shipment: ID=1006 | Route=MK-BG-006 | Skopje -> Sofia | Weight=680.0 kg | Status=CREATED | Valid=true | Score=680.0 | Thread=pool-1-thread-8 | Time=188 ms
+Parallel processing finished in: 428 ms
+Threads used: 12
+=================================
+
+
+
+
+
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\consumer> mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java "-Dexec.mainClass=mk.finki.shipments.ShipmentConsumer"
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for mk.finki.shipments:consumer:jar:1.0-SNAPSHOT
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.slf4j:slf4j-simple:jar -> duplicate declaration of version 2.0.16 @ line 44, column 13
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:consumer >---------------------
+[INFO] Building consumer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ consumer ---
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+=================================
+SHIPMENT KAFKA CONSUMER
+=================================
+Waiting for shipments...
+Received shipment from Kafka:
+Partition: 2
+Offset: 25
+Key: MK-SK-001
+---------------------------------
+Received shipment from Kafka:
+Partition: 2
+Offset: 26
+Key: MK-HR-005
+---------------------------------
+Received shipment from Kafka:
+Partition: 2
+Offset: 27
+Key: MK-HU-010
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 24
+Key: MK-GR-002
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 25
+Key: MK-RS-003
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 26
+Key: MK-AL-007
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 32
+Key: DE-MK-004
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 33
+Key: MK-BG-006
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 34
+Key: IT-MK-008
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 35
+Key: MK-AT-009
+---------------------------------
+Shipments received in this batch: 10
+
+=== PARALLEL PROCESSING ===
+Processed shipment: ID=1010 | Route=MK-HU-010 | Skopje -> Budapest | Weight=870.0 kg | Status=CREATED | Valid=true | Score=870.0 | Thread=pool-1-thread-3 | Time=192 ms
+Processed shipment: ID=1001 | Route=MK-SK-001 | Skopje -> Belgrade | Weight=520.0 kg | Status=CREATED | Valid=true | Score=520.0 | Thread=pool-1-thread-1 | Time=197 ms
+Processed shipment: ID=1003 | Route=MK-RS-003 | Skopje -> Nis | Weight=710.0 kg | Status=IN_TRANSIT | Valid=true | Score=781.0000000000001 | Thread=pool-1-thread-5 | Time=193 ms
+Processed shipment: ID=1007 | Route=MK-AL-007 | Skopje -> Tirana | Weight=390.0 kg | Status=DELIVERED | Valid=true | Score=312.0 | Thread=pool-1-thread-6 | Time=197 ms
+Processed shipment: ID=1008 | Route=IT-MK-008 | Milan -> Skopje | Weight=950.0 kg | Status=IN_TRANSIT | Valid=true | Score=1045.0 | Thread=pool-1-thread-9 | Time=192 ms
+Processed shipment: ID=1004 | Route=DE-MK-004 | Berlin -> Skopje | Weight=1200.0 kg | Status=CREATED | Valid=true | Score=1200.0 | Thread=pool-1-thread-7 | Time=192 ms
+Processed shipment: ID=1002 | Route=MK-GR-002 | Skopje -> Thessaloniki | Weight=340.0 kg | Status=CREATED | Valid=true | Score=340.0 | Thread=pool-1-thread-4 | Time=197 ms
+Processed shipment: ID=1006 | Route=MK-BG-006 | Skopje -> Sofia | Weight=680.0 kg | Status=CREATED | Valid=true | Score=680.0 | Thread=pool-1-thread-8 | Time=197 ms
+Processed shipment: ID=1005 | Route=MK-HR-005 | Skopje -> Zagreb | Weight=450.0 kg | Status=IN_TRANSIT | Valid=true | Score=495.00000000000006 | Thread=pool-1-thread-2 | Time=193 ms
+Processed shipment: ID=1009 | Route=MK-AT-009 | Skopje -> Vienna | Weight=1100.0 kg | Status=CREATED | Valid=true | Score=1100.0 | Thread=pool-1-thread-10 | Time=192 ms
+
+----- PARALLEL RESULTS -----
+Shipments: 10
+Valid shipments: 10
+Invalid shipments: 0
+Total processing time: 525 ms
+Average processing time: 194.20 ms
+Throughput: 19.05 shipments/sec
+Threads used: 12
+Thread pool size: 12
+============================
+=================================
+
+
+
+PO SEQUENTIALPROCESOR
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\consumer> mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java "-Dexec.mainClass=mk.finki.shipments.ShipmentConsumer"
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for mk.finki.shipments:consumer:jar:1.0-SNAPSHOT
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.slf4j:slf4j-simple:jar -> duplicate declaration of version 2.0.16 @ line 44, column 13
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:consumer >---------------------
+[INFO] Building consumer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ consumer ---
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+=================================
+SHIPMENT KAFKA CONSUMER
+=================================
+Waiting for shipments...
+Received shipment from Kafka:
+Partition: 2
+Offset: 31
+Key: MK-SK-001
+---------------------------------
+Received shipment from Kafka:
+Partition: 2
+Offset: 32
+Key: MK-HR-005
+---------------------------------
+Received shipment from Kafka:
+Partition: 2
+Offset: 33
+Key: MK-HU-010
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 30
+Key: MK-GR-002
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 31
+Key: MK-RS-003
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 32
+Key: MK-AL-007
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 40
+Key: DE-MK-004
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 41
+Key: MK-BG-006
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 42
+Key: IT-MK-008
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 43
+Key: MK-AT-009
+---------------------------------
+Shipments received in this batch: 10
+
+=== SEQUENTIAL PROCESSING ===
+Processed shipment: ID=1001 | Route=MK-SK-001 | Skopje -> Belgrade | Weight=520.0 kg | Status=CREATED | Valid=true | Score=520.0 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=186 ms
+Processed shipment: ID=1005 | Route=MK-HR-005 | Skopje -> Zagreb | Weight=450.0 kg | Status=IN_TRANSIT | Valid=true | Score=495.00000000000006 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=115 ms
+Processed shipment: ID=1010 | Route=MK-HU-010 | Skopje -> Budapest | Weight=870.0 kg | Status=CREATED | Valid=true | Score=870.0 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=109 ms
+Processed shipment: ID=1002 | Route=MK-GR-002 | Skopje -> Thessaloniki | Weight=340.0 kg | Status=CREATED | Valid=true | Score=340.0 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=108 ms
+Processed shipment: ID=1003 | Route=MK-RS-003 | Skopje -> Nis | Weight=710.0 kg | Status=IN_TRANSIT | Valid=true | Score=781.0000000000001 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=108 ms
+Processed shipment: ID=1007 | Route=MK-AL-007 | Skopje -> Tirana | Weight=390.0 kg | Status=DELIVERED | Valid=true | Score=312.0 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=109 ms
+Processed shipment: ID=1004 | Route=DE-MK-004 | Berlin -> Skopje | Weight=1200.0 kg | Status=CREATED | Valid=true | Score=1200.0 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=106 ms
+Processed shipment: ID=1006 | Route=MK-BG-006 | Skopje -> Sofia | Weight=680.0 kg | Status=CREATED | Valid=true | Score=680.0 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=111 ms
+Processed shipment: ID=1008 | Route=IT-MK-008 | Milan -> Skopje | Weight=950.0 kg | Status=IN_TRANSIT | Valid=true | Score=1045.0 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=109 ms
+Processed shipment: ID=1009 | Route=MK-AT-009 | Skopje -> Vienna | Weight=1100.0 kg | Status=CREATED | Valid=true | Score=1100.0 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=109 ms
+Sequential processing finished in: 1379 ms
+
+=== PARALLEL PROCESSING ===
+Processed shipment: ID=1008 | Route=IT-MK-008 | Milan -> Skopje | Weight=950.0 kg | Status=IN_TRANSIT | Valid=true | Score=1045.0 | Thread=pool-1-thread-9 | Time=101 ms
+Processed shipment: ID=1005 | Route=MK-HR-005 | Skopje -> Zagreb | Weight=450.0 kg | Status=IN_TRANSIT | Valid=true | Score=495.00000000000006 | Thread=pool-1-thread-2 | Time=102 ms
+Processed shipment: ID=1010 | Route=MK-HU-010 | Skopje -> Budapest | Weight=870.0 kg | Status=CREATED | Valid=true | Score=870.0 | Thread=pool-1-thread-3 | Time=102 ms
+Processed shipment: ID=1006 | Route=MK-BG-006 | Skopje -> Sofia | Weight=680.0 kg | Status=CREATED | Valid=true | Score=680.0 | Thread=pool-1-thread-8 | Time=101 ms
+Processed shipment: ID=1004 | Route=DE-MK-004 | Berlin -> Skopje | Weight=1200.0 kg | Status=CREATED | Valid=true | Score=1200.0 | Thread=pool-1-thread-7 | Time=101 ms
+Processed shipment: ID=1007 | Route=MK-AL-007 | Skopje -> Tirana | Weight=390.0 kg | Status=DELIVERED | Valid=true | Score=312.0 | Thread=pool-1-thread-6 | Time=102 ms
+Processed shipment: ID=1003 | Route=MK-RS-003 | Skopje -> Nis | Weight=710.0 kg | Status=IN_TRANSIT | Valid=true | Score=781.0000000000001 | Thread=pool-1-thread-5 | Time=102 ms
+Processed shipment: ID=1001 | Route=MK-SK-001 | Skopje -> Belgrade | Weight=520.0 kg | Status=CREATED | Valid=true | Score=520.0 | Thread=pool-1-thread-1 | Time=102 ms
+Processed shipment: ID=1002 | Route=MK-GR-002 | Skopje -> Thessaloniki | Weight=340.0 kg | Status=CREATED | Valid=true | Score=340.0 | Thread=pool-1-thread-4 | Time=102 ms
+Processed shipment: ID=1009 | Route=MK-AT-009 | Skopje -> Vienna | Weight=1100.0 kg | Status=CREATED | Valid=true | Score=1100.0 | Thread=pool-1-thread-10 | Time=101 ms
+
+----- PARALLEL RESULTS -----
+Shipments: 10
+Valid shipments: 10
+Invalid shipments: 0
+Total processing time: 112 ms
+Average processing time: 101.60 ms
+Throughput: 89.29 shipments/sec
+Threads used: 12
+Thread pool size: 12
+============================
+=================================
+
+
+
+
+IZVESTAI ZA SEQUENTIAL I PARRALEL ZA 2020
+
+
+
+
+
+Chitanje na izvestai od 2020
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\producer> mvn exec:java "-Dexec.mainClass=mk.finki.shipments.AllReportsTest"
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:producer >---------------------
+[INFO] Building producer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ producer ---
+
+=================================
+LOADING 2020 REPORTS
+=================================
+Reports found: 390
+2026-08-24T10:35:18.606673600Z mk.finki.shipments.AllReportsTest.main() ERRORLog4j API could not find a logging provider.
+Izvestaj - 01.01.2020.xls -> 2 records
+Izvestaj - 02.01.2020.xls -> 3 records
+Izvestaj - 03.01.2020.xls -> 6 records
+Izvestaj - 04.01.2020.xls -> 5 records
+Izvestaj - 05.01.2020.xls -> 5 records
+Izvestaj - 06.01.2020.xls -> 2 records
+Izvestaj - 07.01.2020.xls -> 3 records
+Izvestaj - 08.01.2020.xls -> 6 records
+Izvestaj - 09.01.2020.xls -> 11 records
+Izvestaj - 10.01.2020.xls -> 20 records
+Izvestaj - 11.01.2020.xls -> 7 records
+Izvestaj - 12.01.2020.xls -> 9 records
+Izvestaj - 13.01.2020.xls -> 5 records
+Izvestaj - 14.01.2020.xls -> 12 records
+Izvestaj - 15.01.2020.xls -> 15 records
+Izvestaj - 16.01.2020.xls -> 23 records
+Izvestaj - 17.01.2020.xls -> 16 records
+Izvestaj - 18.01.2020.xls -> 13 records
+Izvestaj - 19.01.2020.xls -> 5 records
+Izvestaj - 20.01.2020.xls -> 13 records
+Izvestaj - 21.01.2020.xls -> 16 records
+Izvestaj - 22.01.2020.xls -> 21 records
+Izvestaj - 23.01.2020.xls -> 16 records
+Izvestaj - 24.01.2020.xls -> 23 records
+Izvestaj - 25.01.2020.xls -> 11 records
+Izvestaj - 26.01.2020.xls -> 5 records
+Izvestaj - 27.01.2020.xls -> 9 records
+Izvestaj - 28.01.2020.xls -> 12 records
+Izvestaj - 29.01.2020.xls -> 27 records
+Izvestaj - 30.01.2020.xls -> 27 records
+Izvestaj - 31.01.2020 - Copy.xls -> 11records
+Mesecen Izvestaj za Dneven Promet JANUARI 2020 (2).xls -> 30 records
+Mesecen Izvestaj za Dneven Promet JANUARI 2020.xls -> 30 records
+Izvestaj - 01.02.2020.xls -> 19 records
+Izvestaj - 02.02.2020.xls -> 6 records
+Izvestaj - 03.02.2020.xls -> 9 records
+Izvestaj - 04.02.2020.xls -> 16 records
+Izvestaj - 05.02.2020.xls -> 21 records
+Izvestaj - 06.02.2020.xls -> 23 records
+Izvestaj - 07.02.2020.xls -> 16 records
+Izvestaj - 08.02.2020.xls -> 24 records
+Izvestaj - 09.02.2020.xls -> 4 records
+Izvestaj - 10.02.2020.xls -> 11 records
+Izvestaj - 11.02.2020.xls -> 15 records
+Izvestaj - 12.02.2020.xls -> 25 records
+Izvestaj - 13.02.2020.xls -> 16 records
+Izvestaj - 14.02.2020.xls -> 16 records
+Izvestaj - 15.02.2020.xls -> 17 records
+Izvestaj - 16.02.2020.xls -> 8 records
+Izvestaj - 17.02.2020.xls -> 8 records
+Izvestaj - 18.02.2020.xls -> 16 records
+Izvestaj - 19.02.2020.xls -> 14 records
+Izvestaj - 20.02.2020.xls -> 18 records
+Izvestaj - 21.02.2020.xls -> 13 records
+Izvestaj - 22.02.2020.xls -> 19 records
+Izvestaj - 23.02.2020.xls -> 5 records
+Izvestaj - 24.02.2020.xls -> 8 records
+Izvestaj - 25.02.2020.xls -> 16 records
+Izvestaj - 26.02.2020.xls -> 26 records
+Izvestaj - 27.02.2020.xls -> 21 records
+Izvestaj - 28.02.2020.xls -> 15 records
+Izvestaj - 29.02.2020.xls -> 21 records
+Mesecen Izvestaj za Dneven Promet FEVRUARI 2020 (2).xls -> 29 records
+Mesecen Izvestaj za Dneven Promet FEVRUARI 2020.xls -> 29 records
+Izvestaj - 01.03.2020.xls -> 15 records
+Izvestaj - 02.03.2020.xls -> 3 records
+Izvestaj - 03.03.2020.xls -> 12 records
+Izvestaj - 04.03.2020.xls -> 20 records
+Izvestaj - 05.03.2020.xls -> 23 records
+Izvestaj - 06.03.2020.xls -> 20 records
+Izvestaj - 07.03.2020.xls -> 12 records
+Izvestaj - 08.03.2020.xls -> 6 records
+Izvestaj - 09.03.2020.xls -> 15 records
+Izvestaj - 10.03.2020.xls -> 15 records
+Izvestaj - 11.03.2020.xls -> 20 records
+Izvestaj - 12.03.2020.xls -> 24 records
+Izvestaj - 13.03.2020.xls -> 22 records
+Izvestaj - 14.03.2020.xls -> 16 records
+Izvestaj - 15.03.2020.xls -> 6 records
+Izvestaj - 16.03.2020.xls -> 6 records
+Izvestaj - 17.03.2020.xls -> 16 records
+Izvestaj - 18.03.2020.xls -> 10 records
+Izvestaj - 19.03.2020.xls -> 21 records
+Izvestaj - 20.03.2020.xls -> 17 records
+Izvestaj - 21.03.2020.xls -> 13 records
+Izvestaj - 22.03.2020.xls -> 3 records
+Izvestaj - 23.03.2020.xls -> 7 records
+Izvestaj - 24.03.2020.xls -> 11 records
+Izvestaj - 25.03.2020.xls -> 17 records
+Izvestaj - 26.03.2020.xls -> 13 records
+Izvestaj - 27.03.2020.xls -> 20 records
+Izvestaj - 28.03.2020.xls -> 20 records
+Izvestaj - 29.03.2020.xls -> 6 records
+Izvestaj - 30.03.2020.xls -> 9 records
+Izvestaj - 31.03.2020.xls -> 20 records
+Mesecen Izvestaj za Dneven Promet MART2020 (2).xls -> 30 records
+Mesecen Izvestaj za Dneven Promet MART2020.xls -> 30 records
+Izvestaj - 01.04.2020.xls -> 22 records
+Izvestaj - 02.04.2020.xls -> 15 records
+Izvestaj - 03.04.2020.xls -> 13 records
+Izvestaj - 04.04.2020.xls -> 17 records
+Izvestaj - 05.04.2020.xls -> 9 records
+Izvestaj - 06.04.2020.xls -> 9 records
+Izvestaj - 07.04.2020.xls -> 15 records
+Izvestaj - 08.04.2020.xls -> 13 records
+Izvestaj - 09.04.2020.xls -> 12 records
+Izvestaj - 10.04.2020.xls -> 15 records
+Izvestaj - 11.04.2020.xls -> 11 records
+Izvestaj - 12.04.2020.xls -> 3 records
+Izvestaj - 13.04.2020.xls -> 11 records
+Izvestaj - 14.04.2020.xls -> 20 records
+Izvestaj - 15.04.2020.xls -> 17 records
+Izvestaj - 16.04.2020.xls -> 9 records
+Izvestaj - 17.04.2020.xls -> 3 records
+Izvestaj - 18.04.2020.xls -> 3 records
+Izvestaj - 19.04.2020.xls -> 2 records
+Izvestaj - 20.04.2020.xls -> 2 records
+Izvestaj - 21.04.2020.xls -> 4 records
+Izvestaj - 22.04.2020.xls -> 13 records
+Izvestaj - 23.04.2020.xls -> 10 records
+Izvestaj - 24.04.2020.xls -> 18 records
+Izvestaj - 25.04.2020.xls -> 10 records
+Izvestaj - 26.04.2020.xls -> 6 records
+Izvestaj - 27.04.2020.xls -> 9 records
+Izvestaj - 28.04.2020.xls -> 11 records
+Izvestaj - 29.04.2020.xls -> 21 records
+Izvestaj - 30.04.2020.xls -> 9 records
+Mesecen Izvestaj za Dneven Promet APRIL 2020 (2).xls -> 29 records
+Mesecen Izvestaj za Dneven Promet APRIL 2020.xls -> 29 records
+Izvestaj - 01.05.2020.xls -> 14 records
+Izvestaj - 02.05.2020.xls -> 3 records
+Izvestaj - 03.05.2020.xls -> 5 records
+Izvestaj - 04.05.2020.xls -> 12 records
+Izvestaj - 05.05.2020.xls -> 20 records
+Izvestaj - 06.05.2020.xls -> 14 records
+Izvestaj - 07.05.2020.xls -> 15 records
+Izvestaj - 08.05.2020.xls -> 21 records
+Izvestaj - 09.05.2020.xls -> 15 records
+Izvestaj - 10.05.2020.xls -> 6 records
+Izvestaj - 11.05.2020.xls -> 10 records
+Izvestaj - 12.05.2020.xls -> 20 records
+Izvestaj - 13.05.2020.xls -> 21 records
+Izvestaj - 14.05.2020.xls -> 19 records
+Izvestaj - 15.05.2020.xls -> 11 records
+Izvestaj - 16.05.2020.xls -> 11 records
+Izvestaj - 17.05.2020.xls -> 6 records
+Izvestaj - 18.05.2020.xls -> 8 records
+Izvestaj - 19.05.2020.xls -> 22 records
+Izvestaj - 20.05.2020.xls -> 20 records
+Izvestaj - 21.05.2020.xls -> 16 records
+Izvestaj - 22.05.2020.xls -> 16 records
+Izvestaj - 23.05.2020.xls -> 12 records
+Izvestaj - 24.05.2020.xls -> 2 records
+Izvestaj - 25.05.2020.xls -> 6 records
+Izvestaj - 26.05.2020.xls -> 8 records
+Izvestaj - 27.05.2020.xls -> 13 records
+Izvestaj - 28.05.2020.xls -> 13 records
+Izvestaj - 29.05.2020.xls -> 14 records
+Izvestaj - 30.05.2020.xls -> 15 records
+Izvestaj - 31.05.2020.xls -> 8 records
+Mesecen Izvestaj za Dneven Promet MAJ 2020 (2).xls -> 30 records
+Mesecen Izvestaj za Dneven Promet MAJ 2020.xls -> 30 records
+Izvestaj - 01.06.2020.xls -> 6 records
+Izvestaj - 02.06.2020.xls -> 9 records
+Izvestaj - 03.06.2020.xls -> 14 records
+Izvestaj - 04.2020.xls -> 17 records
+Izvestaj - 05.06.2020.xls -> 16 records
+Izvestaj - 06.06.2020.xls -> 11 records
+Izvestaj - 07.06.2020.xls -> 7 records
+Izvestaj - 08.06.2020.xls -> 4 records
+Izvestaj - 09.06.2020.xls -> 5 records
+Izvestaj - 10.06.2020.xls -> 19 records
+Izvestaj - 11.06.2020.xls -> 21 records
+Izvestaj - 12.06.2020.xls -> 17 records
+Izvestaj - 13.06.2020.xls -> 23 records
+Izvestaj - 14.06.2020.xls -> 6 records
+Izvestaj - 15.06.2020.xls -> 6 records
+Izvestaj - 16.06.2020.xls -> 10 records
+Izvestaj - 17.06.2020.xls -> 21 records
+Izvestaj - 18.06.2020.xls -> 16 records
+Izvestaj - 19.06.2020.xls -> 15 records
+Izvestaj - 20.06.2020.xls -> 9 records
+Izvestaj - 21.06.2020.xls -> 5 records
+Izvestaj - 22.06.2020.xls -> 11 records
+Izvestaj - 23.06.2020.xls -> 13 records
+Izvestaj - 24.06.2020.xls -> 17 records
+Izvestaj - 25.06.2020.xls -> 21 records
+Izvestaj - 26.06.2020.xls -> 18 records
+Izvestaj - 27.06.2020.xls -> 21 records
+Izvestaj - 28.06.2020.xls -> 8 records
+Izvestaj - 29.06.2020.xls -> 7 records
+Izvestaj - 30.06.2020.xls -> 19 records
+Mesecen Izvestaj za Dneven Promet JUNI2020 (2).xls -> 29 records
+Mesecen Izvestaj za Dneven Promet JUNI2020.xls -> 29 records
+Izvestaj - 01.07.2020.xls -> 16 records
+Izvestaj - 02.07.2020.xls -> 18 records
+Izvestaj - 03.07.2020.xls -> 18 records
+Izvestaj - 04.07.2020.xls -> 16 records
+Izvestaj - 05.07.2020.xls -> 7 records
+Izvestaj - 06.07.2020.xls -> 7 records
+Izvestaj - 07.07.2020.xls -> 21 records
+Izvestaj - 08.07.2020.xls -> 15 records
+Izvestaj - 09.07.2020.xls -> 19 records
+Izvestaj - 10.07.2020.xls -> 17 records
+Izvestaj - 11.07.2020.xls -> 11 records
+Izvestaj - 12.07.2020.xls -> 4 records
+Izvestaj - 13.07.2020.xls -> 4 records
+Izvestaj - 14.07.2020.xls -> 15 records
+Izvestaj - 15.07.2020.xls -> 14 records
+Izvestaj - 16.07.2020.xls -> 18 records
+Izvestaj - 17.07.2020.xls -> 10 records
+Izvestaj - 18.07.2020.xls -> 11 records
+Izvestaj - 19.07.2020.xls -> 5 records
+Izvestaj - 20.07.2020.xls -> 6 records
+Izvestaj - 21.07.2020.xls -> 14 records
+Izvestaj - 22.07.2020.xls -> 22 records
+Izvestaj - 23.07.2020.xls -> 24 records
+Izvestaj - 24.07.2020.xls -> 25 records
+Izvestaj - 25.07.2020.xls -> 22 records
+Izvestaj - 26.07.2020.xls -> 5 records
+Izvestaj - 27.07.2020.xls -> 10 records
+Izvestaj - 28.07.2020.xls -> 24 records
+Izvestaj - 29.07.2020.xls -> 25 records
+Izvestaj - 30.07.2020.xls -> 26 records
+Izvestaj - 31.07.2020.xls -> 20 records
+Mesecen Izvestaj za Dneven Promet JULI2020 (2).xls -> 30 records
+Mesecen Izvestaj za Dneven Promet JULI2020.xls -> 30 records
+Izvestaj - 01.08.2020.xls -> 20 records
+Izvestaj - 02.08.2020.xls -> 5 records
+Izvestaj - 03.08.2020.xls -> 9 records
+Izvestaj - 04.08.2020.xls -> 17 records
+Izvestaj - 05.08.2020.xls -> 17 records
+Izvestaj - 06.08.2020.xls -> 16 records
+Izvestaj - 07.08.2020.xls -> 28 records
+Izvestaj - 08.08.2020.xls -> 26 records
+Izvestaj - 09.08.2020.xls -> 5 records
+Izvestaj - 10.08.2020.xls -> 10 records
+Izvestaj - 11.08.2020.xls -> 19 records
+Izvestaj - 12.08.2020.xls -> 11 records
+Izvestaj - 13.08.2020.xls -> 18 records
+Izvestaj - 14.08.2020.xls -> 20 records
+Izvestaj - 15.08.2020.xls -> 8 records
+Izvestaj - 16.08.2020.xls -> 2 records
+Izvestaj - 17.08.2020.xls -> 6 records
+Izvestaj - 18.08.2020.xls -> 7 records
+Izvestaj - 19.08.2020.xls -> 8 records
+Izvestaj - 20.08.2020.xls -> 22 records
+Izvestaj - 21.08.2020.xls -> 18 records
+Izvestaj - 22.08.2020.xls -> 9 records
+Izvestaj - 23.08.2020.xls -> 3 records
+Izvestaj - 24.08.2020.xls -> 4 records
+Izvestaj - 25.08.2020.xls -> 18 records
+Izvestaj - 26.08.2020.xls -> 16 records
+Izvestaj - 27.08.2020.xls -> 19 records
+Izvestaj - 28.08.2020.xls -> 17 records
+Izvestaj - 29.08.2020.xls -> 13 records
+Izvestaj - 30.08.2020.xls -> 1 records
+Izvestaj - 31.08.2020.xls -> 8 records
+Mesecen Izvestaj za Dneven Promet AVGUST 2020 (2).xls -> 30 records
+Mesecen Izvestaj za Dneven Promet AVGUST 2020.xls -> 30 records
+Izvestaj - 01.09.2020.xls -> 40 records
+Izvestaj - 02.09.2020.xls -> 11 records
+Izvestaj - 03.09.2020.xls -> 11 records
+Izvestaj - 04.09.2020.xls -> 14 records
+Izvestaj - 05.09.2020.xls -> 17 records
+Izvestaj - 06.09.2020.xls -> 4 records
+Izvestaj - 07.09.2020.xls -> 11 records
+Izvestaj - 08.09.2020.xls -> 15 records
+Izvestaj - 09.09.2020.xls -> 20 records
+Izvestaj - 10.09.2020.xls -> 20 records
+Izvestaj - 11.09.2020.xls -> 12 records
+Izvestaj - 12.09.2020.xls -> 21 records
+Izvestaj - 13.09.2020.xls -> 3 records
+Izvestaj - 14.09.2020.xls -> 8 records
+Izvestaj - 15.09.2020.xls -> 23 records
+Izvestaj - 16.09.2020.xls -> 16 records
+Izvestaj - 17.09.2020.xls -> 19 records
+Izvestaj - 18.09.2020.xls -> 15 records
+Izvestaj - 19.09.2020.xls -> 16 records
+Izvestaj - 20.09.2020.xls -> 2 records
+Izvestaj - 21.09.2020.xls -> 10 records
+Izvestaj - 22.09.2020.xls -> 19 records
+Izvestaj - 23.09.2020.xls -> 19 records
+Izvestaj - 24.09.2020.xls -> 26 records
+Izvestaj - 25.09.2020.xls -> 19 records
+Izvestaj - 26.09.2020.xls -> 18 records
+Izvestaj - 27.09.2020.xls -> 3 records
+Izvestaj - 28.09.2020.xls -> 8 records
+Izvestaj - 29.09.2020.xls -> 14 records
+Izvestaj - 30.09.2020.xls -> 22 records
+Mesecen Izvestaj za Dneven Promet SEPTEMVRI 2020 (2).xls -> 29 records
+Mesecen Izvestaj za Dneven Promet SEPTEMVRI 2020.xls -> 29 records
+Izvestaj - 01.10.2020.xls -> 14 records
+Izvestaj - 02.10.2020.xls -> 26 records
+Izvestaj - 03.10.2020.xls -> 15 records
+Izvestaj - 04.10.2020.xls -> 4 records
+Izvestaj - 05.10.2020.xls -> 9 records
+Izvestaj - 06.10.2020.xls -> 14 records
+Izvestaj - 07.10.2020.xls -> 18 records
+Izvestaj - 08.10.2020.xls -> 13 records
+Izvestaj - 09.10.2020.xls -> 23 records
+Izvestaj - 10.10.2020.xls -> 13 records
+Izvestaj - 11.10.2020.xls -> 5 records
+Izvestaj - 12.10.2020.xls -> 10 records
+Izvestaj - 13.10.2020.xls -> 25 records
+Izvestaj - 14.10.2020.xls -> 15 records
+Izvestaj - 15.10.2020.xls -> 23 records
+Izvestaj - 16.10.2020.xls -> 18 records
+Izvestaj - 17.10.2020.xls -> 13 records
+Izvestaj - 18.10.2020.xls -> 4 records
+Izvestaj - 19.10.2020.xls -> 3 records
+Izvestaj - 20.10.2020.xls -> 22 records
+Izvestaj - 21.10.2020.xls -> 21 records
+Izvestaj - 22.10.2020.xls -> 24 records
+Izvestaj - 23.10.2020.xls -> 21 records
+Izvestaj - 24.10.2020.xls -> 17 records
+Izvestaj - 25.10.2020.xls -> 3 records
+Izvestaj - 26.10.2020.xls -> 4 records
+Izvestaj - 27.10.2020.xls -> 15 records
+Izvestaj - 28.10.2020.xls -> 12 records
+Izvestaj - 29.10.2020.xls -> 9 records
+Izvestaj - 30.10.2020.xls -> 26 records
+Izvestaj - 31.10.2020.xls -> 18 records
+Mesecen Izvestaj za Dneven Promet OKTOMVRI 2020 (2).xls -> 30 records
+Mesecen Izvestaj za Dneven Promet OKTOMVRI 2020.xls -> 30 records
+Izvestaj - 01.11.2020.xls -> 7 records
+Izvestaj - 02.11.2020.xls -> 13 records
+Izvestaj - 03.11.2020.xls -> 14 records
+Izvestaj - 04.11.2020.xls -> 13 records
+Izvestaj - 05.11.2020.xls -> 15 records
+Izvestaj - 06.11.2020.xls -> 15 records
+Izvestaj - 07.11.2020.xls -> 19 records
+Izvestaj - 08.11.2020.xls -> 4 records
+Izvestaj - 09.11.2020.xls -> 7 records
+Izvestaj - 10.11.2020.xls -> 17 records
+Izvestaj - 11.11.2020.xls -> 21 records
+Izvestaj - 12.11.2020.xls -> 18 records
+Izvestaj - 13.11.2020.xls -> 20 records
+Izvestaj - 14.11.2020.xls -> 17 records
+Izvestaj - 15.11.2020.xls -> 5 records
+Izvestaj - 16.11.2020.xls -> 8 records
+Izvestaj - 17.11.2020.xls -> 15 records
+Izvestaj - 18.11.2020.xls -> 27 records
+Izvestaj - 19.11.2020.xls -> 22 records
+Izvestaj - 20.11.2020.xls -> 16 records
+Izvestaj - 21.11.2020.xls -> 16 records
+Izvestaj - 22.11.2020.xls -> 8 records
+Izvestaj - 23.11.2020.xls -> 5 records
+Izvestaj - 24.11.2020.xls -> 2 records
+Izvestaj - 25.11.2020.xls -> 23 records
+Izvestaj - 26.11.2020.xls -> 13 records
+Izvestaj - 27.11.2020.xls -> 27 records
+Izvestaj - 28.11.2020.xls -> 19 records
+Izvestaj - 29.11.2020.xls -> 10 records
+Izvestaj - 30.11.2020.xls -> 6 records
+Mesecen Izvestaj za Dneven Promet NOEMVRI 2020 (2).xls -> 29 records
+Mesecen Izvestaj za Dneven Promet NOEMVRI 2020.xls -> 29 records
+Izvestaj - 01.12.2020.xls -> 12 records
+Izvestaj - 02.12.2020.xls -> 20 records
+Izvestaj - 03.12.2020.xls -> 27 records
+Izvestaj - 04.12.2020.xls -> 19 records
+Izvestaj - 05.12.2020.xls -> 15 records
+Izvestaj - 06.12.2020.xls -> 8 records
+Izvestaj - 07.12.2020.xls -> 10 records
+Izvestaj - 08.12.2020.xls -> 15 records
+Izvestaj - 09.12.2020.xls -> 26 records
+Izvestaj - 10.12.2020.xls -> 16 records
+Izvestaj - 11.12.2020.xls -> 12 records
+Izvestaj - 12.12.2020.xls -> 23 records
+Izvestaj - 13.12.2020.xls -> 7 records
+Izvestaj - 14.12.2020.xls -> 13 records
+Izvestaj - 15.12.2020.xls -> 17 records
+Izvestaj - 16.12.2020.xls -> 18 records
+Izvestaj - 17.12.2020.xls -> 25 records
+Izvestaj - 18.12.2020.xls -> 25 records
+Izvestaj - 19.12.2020.xls -> 16 records
+Izvestaj - 20.12.2020.xls -> 7 records
+Izvestaj - 21.12.2020.xls -> 5 records
+Izvestaj - 22.12.2020.xls -> 14 records
+Izvestaj - 23.12.2020.xls -> 23 records
+Izvestaj - 24.12.2020.xls -> 15 records
+Izvestaj - 25.12.2020.xls -> 10 records
+Izvestaj - 26.12.2020.xls -> 3 records
+Izvestaj - 27.12.2020.xls -> 2 records
+Izvestaj - 28.12.2020.xls -> 8 records
+Izvestaj - 29.12.2020.xls -> 18 records
+Izvestaj - 30.12.2020.xls -> 17 records
+Izvestaj - 31.12.2020.xls -> 7 records
+Mesecen Izvestaj za Dneven Promet DEKEMVRI 2020 (2).xls -> 30 records
+Mesecen Izvestaj za Dneven Promet DEKEMVRI 2020.xls -> 30 records
+---------------------------------
+Total records loaded: 5730
+=================================
+
+=================================
+ALL REPORTS TEST
+=================================
+Total records: 5730
+Loading time: 5292 ms
+
+First records:
+1. ShipmentRecord{date='01.01.2020', carrier='', goods='', exporter='', exporterCountry='', importer='', importerCountry='', declarationType='', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+2. ShipmentRecord{date='01.01.2020', carrier='', goods='', exporter='', exporterCountry='', importer='', importerCountry='', declarationType='0', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+3. ShipmentRecord{date='02.01.2020', carrier='Mdr Transport  Bogdanci', goods='igracki', exporter='Sigal DiametamorGrcija', exporterCountry='', importer='Atlantik FM  Skopje', importerCountry='', declarationType='607990T9', declarationNumber='', revenueMKD=600.0, revenueEUR=0.0}
+4. ShipmentRecord{date='02.01.2020', carrier='', goods='', exporter='', exporterCountry='', importer='', importerCountry='', declarationType='', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+5. ShipmentRecord{date='02.01.2020', carrier='', goods='', exporter='', exporterCountry='', importer='', importerCountry='', declarationType='1', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+6. ShipmentRecord{date='03.01.2020', carrier='Tehno transport Srebrenica Bih', goods='portokali', exporter='Best fruit Grcija', exporterCountry='', importer='Merfruit Brcko Bih', importerCountry='', declarationType='608357T4', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+7. ShipmentRecord{date='03.01.2020', carrier='Ino prevoz Nis', goods='aditivi', exporter='Geohelas Grcija', exporterCountry='', importer='Vitafor balkan Belgrad', importerCountry='', declarationType='608613T1', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+8. ShipmentRecord{date='03.01.2020', carrier='Ino prevoz Nis', goods='pesok za domasni milenici', exporter='GeohelasGrcija', exporterCountry='', importer='M&j trade Belgrad', importerCountry='', declarationType='608626T3', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+9. ShipmentRecord{date='03.01.2020', carrier='Nala trans Bih', goods='portokali', exporter='Alex Grcija', exporterCountry='', importer='Jase trade Brcko Bih', importerCountry='', declarationType='608648T0', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+10. ShipmentRecord{date='03.01.2020', carrier='', goods='', exporter='', exporterCountry='', importer='', importerCountry='', declarationType='', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+
+
+
+
+PARTITIONS OD KAFKA 
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\producer> mvn exec:java "-Dexec.mainClass=mk.finki.shipments.ShipmentKafkaProducerTest"
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:producer >---------------------
+[INFO] Building producer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ producer ---
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Sent shipment | key=02.01.2020-Mdr Transport Bogdanci-Atlantik FM Skopje | partition=0 | offset=44
+Sent shipment | key=03.01.2020-Tehno transport Srebrenica Bih-Merfruit Brcko Bih | partition=1 | offset=33
+Sent shipment | key=03.01.2020-Ino prevoz Nis-Vitafor balkan Belgrad | partition=1 | offset=34
+Kafka test finished.
+
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing> docker exec kafka kafka-topics --bootstrap-server localhost:9092 --describe --topic shipments.raw
+Topic: shipments.raw    TopicId: P7S7BWOpRZq_qr7fDIbdjA        PartitionCount: 3      ReplicationFactor: 1    Configs: 
+        Topic: shipments.raw    Partition: 0   Leader: 1       Replicas: 1   Isr: 1
+        Topic: shipments.raw    Partition: 1   Leader: 1       Replicas: 1   Isr: 1
+        Topic: shipments.raw    Partition: 2   Leader: 1       Replicas: 1   Isr: 1
+
+SEQUENTIAL VS PARRALEL
+
+----- SEQUENTIAL RESULTS -----
+Shipments: 500
+Valid shipments: 500
+Invalid shipments: 0
+Total processing time: 54410 ms
+Throughput: 9.19 shipments/sec
+Threads used: 1
+==============================
+
+----- PARALLEL RESULTS -----
+Shipments: 500
+Valid shipments: 500
+Invalid shipments: 0
+Total processing time: 4585 ms
+Throughput: 109.05 shipments/sec
+Threads used: 12
+============================
+
+========== COMPARISON ==========
+Sequential time: 54410 ms
+Parallel time: 4585 ms
+Speedup: 11.87x
+================================
+
+Received batch: 500 shipments
+
+
+
+EXP2 SEARCHING na ist nacin moze i po broj na kamion i da se najde dali e izlezen od drzavata
+=================================
+ROUTE SEARCH BENCHMARK
+=================================
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details. 
+Reading shipments from Kafka... 
+ 
+Total shipments loaded: 26001 
+ 
+Searching route: -> 
+ 
+===== SEQUENTIAL ROUTE SEARCH ===== 
+Route: -> 
+Shipments searched: 26001 
+Matches found: 752 
+Search time: 7 ms 
+=================================== 
+ 
+===== PARALLEL ROUTE SEARCH ===== 
+Route: -> 
+Shipments searched: 26001 
+Matches found: 752 
+Search time: 4 ms 
+Threads used: 12 
+================================= 
+ 
+========== SEARCH COMPARISON ========== 
+Route: -> 
+Total shipments: 26001 
+Sequential matches: 752 
+Parallel matches: 752 
+Sequential time: 11 ms 
+Parallel time: 6 ms 
+Speedup: 1.83x 
+
+
+
+PREZ
+„Проектот комбинира два концепти. Kafka овозможува дистрибуција на податоците преку partitions и consumer groups, додека во рамките на секој Consumer користиме multithreading за паралелна обработка на shipment податоците.“
+              DISTRIBUTED
+                   │
+              ┌────┴────┐
+              │  Kafka  │
+              └────┬────┘
+                   │
+          ┌────────┼────────┐
+          ▼        ▼        ▼
+        C1/P0    C2/P1    C3/P2
+          │        │        │
+          ▼        ▼        ▼
+       Threads  Threads  Threads
+          └────────┼────────┘
+                   ▼
+              PARALLEL
+
+
+CHAT ZA PREZ
+super, sega celoto ova so site cekori do sega i informacii za proektot opisi gi kako edna prikazna vo power point ili canva so tabeli grafici od info sto go dobivme direktno od proektot. Se da e free, da ne treba da se plakja. Objasni gi i 4te eksperimenti koi gi napravivme so dokazi i akko tie ke ja olesnat rabotata na eden spediter. Vodi se po ova SHIPMENT PROCESSING BENCHMARK
+Number of shipments: 20
+=================================
+
+=== SEQUENTIAL PROCESSING ===
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 501 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 511 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 505 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 512 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 512 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 507 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 510 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 512 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 512 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 513 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 513 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 514 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 507 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 515 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 515 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 511 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 502 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 511 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 512 ms
+Processed shipment by thread: mk.finki.shipments.ProcessingBenchmark.main() | Time: 511 ms
+Sequential processing finished in: 10222 ms
+
+=== PARALLEL PROCESSING ===
+Processed shipment by thread: pool-1-thread-4| Time: 513 ms
+Processed shipment by thread: pool-1-thread-12 | Time: 513 ms
+Processed shipment by thread: pool-1-thread-3| Time: 514 ms
+Processed shipment by thread: pool-1-thread-7| Time: 513 ms
+Processed shipment by thread: pool-1-thread-6| Time: 513 ms
+Processed shipment by thread: pool-1-thread-10 | Time: 513 ms
+Processed shipment by thread: pool-1-thread-2| Time: 514 ms
+Processed shipment by thread: pool-1-thread-8| Time: 513 ms
+Processed shipment by thread: pool-1-thread-5| Time: 513 ms
+Processed shipment by thread: pool-1-thread-1| Time: 514 ms
+Processed shipment by thread: pool-1-thread-9| Time: 513 ms
+Processed shipment by thread: pool-1-thread-11 | Time: 513 ms
+Processed shipment by thread: pool-1-thread-12 | Time: 501 ms
+Processed shipment by thread: pool-1-thread-4| Time: 501 ms
+Processed shipment by thread: pool-1-thread-10 | Time: 513 ms
+Processed shipment by thread: pool-1-thread-3| Time: 513 ms
+Processed shipment by thread: pool-1-thread-8| Time: 513 ms
+Processed shipment by thread: pool-1-thread-7| Time: 513 ms
+Processed shipment by thread: pool-1-thread-6| Time: 513 ms
+Processed shipment by thread: pool-1-thread-2| Time: 513 ms
+Parallel processing finished in: 1040 ms
+Threads used: 12
+
+=================================
+BENCHMARK FINISHED
+
+
+
+
+
+
+
+
+po trgnuvanje na thread.sleep(500)
+
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\consumer> mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java "-Dexec.mainClass=mk.finki.shipments.ProcessingBenchmark"
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:consumer >---------------------
+[INFO] Building consumer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ consumer ---
+=================================
+SHIPMENT PROCESSING BENCHMARK
+Number of shipments: 20
+=================================
+
+=== SEQUENTIAL PROCESSING ===
+Processed shipment: ID=1 | Route=TEST-1 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=35 ms
+Processed shipment: ID=2 | Route=TEST-2 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=3 | Route=TEST-3 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=4 | Route=TEST-4 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=5 | Route=TEST-5 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=6 | Route=TEST-6 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=7 | Route=TEST-7 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=8 | Route=TEST-8 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=9 | Route=TEST-9 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=10 | Route=TEST-10 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=11 | Route=TEST-11 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=12 | Route=TEST-12 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=13 | Route=TEST-13 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=14 | Route=TEST-14 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=15 | Route=TEST-15 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=16 | Route=TEST-16 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=17 | Route=TEST-17 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=1 ms
+Processed shipment: ID=18 | Route=TEST-18 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=19 | Route=TEST-19 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Processed shipment: ID=20 | Route=TEST-20 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=0 ms
+Sequential processing finished in: 164 ms
+
+=== PARALLEL PROCESSING ===
+Processed shipment: ID=6 | Route=TEST-6 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-6 | Time=0 ms
+Processed shipment: ID=4 | Route=TEST-4 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-4 | Time=0 ms
+Processed shipment: ID=2 | Route=TEST-2 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-2 | Time=0 ms
+Processed shipment: ID=13 | Route=TEST-13 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-6 | Time=0 ms
+Processed shipment: ID=12 | Route=TEST-12 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-12 | Time=0 ms
+Processed shipment: ID=1 | Route=TEST-1 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-1 | Time=0 ms
+Processed shipment: ID=17 | Route=TEST-17 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-12 | Time=0 ms
+Processed shipment: ID=16 | Route=TEST-16 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-6 | Time=0 ms
+Processed shipment: ID=15 | Route=TEST-15 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-2 | Time=0 ms
+Processed shipment: ID=10 | Route=TEST-10 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-10 | Time=0 ms
+Processed shipment: ID=11 | Route=TEST-11 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-11 | Time=0 ms
+Processed shipment: ID=14 | Route=TEST-14 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-4 | Time=0 ms
+Processed shipment: ID=3 | Route=TEST-3 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-3 | Time=0 ms
+Processed shipment: ID=9 | Route=TEST-9 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-9 | Time=0 ms
+Processed shipment: ID=8 | Route=TEST-8 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-8 | Time=0 ms
+Processed shipment: ID=7 | Route=TEST-7 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-7 | Time=1 ms
+Processed shipment: ID=5 | Route=TEST-5 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-5 | Time=0 ms
+Processed shipment: ID=20 | Route=TEST-20 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-6 | Time=1 ms
+Processed shipment: ID=19 | Route=TEST-19 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-12 | Time=0 ms
+Processed shipment: ID=18 | Route=TEST-18 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-1-thread-1 | Time=0 ms
+Parallel processing finished in: 10 ms
+Threads used: 12
+
+=================================
+BENCHMARK FINISHED
+=================================
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.596 s
+[INFO] Finished at: 2026-08-22T22:34:58+02:00
+[INFO] ------------------------------------------------------------------------
+
+
+first end-to-end
+
+PRODUCER
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\producer> mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java "-Dexec.mainClass=mk.finki.shipments.ShipmentProducer"
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for mk.finki.shipments:producer:jar:1.0-SNAPSHOT
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.apache.kafka:kafka-clients:jar -> duplicate declaration of version 3.9.0 @line 41, column 21
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: com.fasterxml.jackson.core:jackson-databind:jar -> duplicate declaration of version 2.18.2 @ line 47, column 13
+[WARNING] 
+[WARNING] It is highly recommended to fixthese problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:producer >---------------------
+[INFO] Building producer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ producer ---
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Sent shipment: 1001
+Sent shipment: 1002
+Sent shipment: 1003
+Sent shipment: 1004
+Sent shipment: 1005
+Sent shipment: 1006
+Sent shipment: 1007
+Sent shipment: 1008
+Sent shipment: 1009
+Sent shipment: 1010
+All shipments sent successfully.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.771 s
+[INFO] Finished at: 2026-08-22T22:49:52+02:00
+[INFO] ------------------------------------------------------------------------
+
+CONSUMER
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\consumer> mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java "-Dexec.mainClass=mk.finki.shipments.ShipmentConsumer"
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:consumer >---------------------
+[INFO] Building consumer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ consumer ---
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+=================================
+SHIPMENT KAFKA CONSUMER
+=================================
+Waiting for shipments...
+Received shipment from Kafka:
+Partition: 2
+Offset: 7
+Key: MK-SK-001
+---------------------------------
+Received shipment from Kafka:
+Partition: 2
+Offset: 8
+Key: MK-HR-005
+---------------------------------
+Received shipment from Kafka:
+Partition: 2
+Offset: 9
+Key: MK-HU-010
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 6
+Key: MK-GR-002
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 7
+Key: MK-RS-003
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 8
+Key: MK-AL-007
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 8
+Key: DE-MK-004
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 9
+Key: MK-BG-006
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 10
+Key: IT-MK-008
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 11
+Key: MK-AT-009
+---------------------------------
+Shipments received in this batch: 10
+
+=== PARALLEL PROCESSING ===
+Processed shipment: ID=1003 | Route=MK-RS-003 | Skopje -> Nis | Weight=710.0 kg | Status=IN_TRANSIT | Valid=true | Score=781.0 | Thread=pool-1-thread-5 | Time=127 ms
+Processed shipment: ID=1005 | Route=MK-HR-005 | Skopje -> Zagreb | Weight=450.0 kg | Status=IN_TRANSIT | Valid=true | Score=495.0 | Thread=pool-1-thread-2 | Time=128 ms
+Processed shipment: ID=1006 | Route=MK-BG-006 | Skopje -> Sofia | Weight=680.0 kg | Status=CREATED | Valid=true | Score=680.0 | Thread=pool-1-thread-8 | Time=127 ms
+Processed shipment: ID=1007 | Route=MK-AL-007 | Skopje -> Tirana | Weight=390.0 kg | Status=DELIVERED | Valid=true | Score=312.0 | Thread=pool-1-thread-6 | Time=128 ms
+Processed shipment: ID=1002 | Route=MK-GR-002 | Skopje -> Thessaloniki | Weight=340.0 kg | Status=CREATED | Valid=true | Score=340.0 | Thread=pool-1-thread-4 | Time=127 ms
+Processed shipment: ID=1001 | Route=MK-SK-001 | Skopje -> Belgrade | Weight=520.0 kg | Status=CREATED | Valid=true | Score=520.0 | Thread=pool-1-thread-1 | Time=127 ms
+Processed shipment: ID=1009 | Route=MK-AT-009 | Skopje -> Vienna | Weight=1100.0 kg | Status=CREATED | Valid=true | Score=1100.0 | Thread=pool-1-thread-10 | Time=128 ms
+Processed shipment: ID=1004 | Route=DE-MK-004 | Berlin -> Skopje | Weight=1200.0 kg | Status=CREATED | Valid=true | Score=1200.0 | Thread=pool-1-thread-7 | Time=127 ms
+Processed shipment: ID=1008 | Route=IT-MK-008 | Milan -> Skopje | Weight=950.0 kg | Status=IN_TRANSIT | Valid=true | Score=1045.0 | Thread=pool-1-thread-9 | Time=127 ms
+Processed shipment: ID=1010 | Route=MK-HU-010 | Skopje -> Budapest | Weight=870.0 kg | Status=CREATED | Valid=true | Score=870.0 | Thread=pool-1-thread-3 | Time=127 ms
+Parallel processing finished in: 559 ms
+Threads used: 12
+
+
+PRV SS OD CHAT 
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\producer> mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java "-Dexec.mainClass=mk.finki.shipments.ShipmentProducer"
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for mk.finki.shipments:producer:jar:1.0-SNAPSHOT
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.apache.kafka:kafka-clients:jar -> duplicate declaration of version 3.9.0 @ line 41, column 21
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: com.fasterxml.jackson.core:jackson-databind:jar -> duplicate declaration of version 2.18.2 @ line 47, column 13
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:producer >---------------------
+[INFO] Building producer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ producer ---
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Sent shipment: 1001
+Sent shipment: 1002
+Sent shipment: 1003
+Sent shipment: 1004
+Sent shipment: 1005
+Sent shipment: 1006
+Sent shipment: 1007
+Sent shipment: 1008
+Sent shipment: 1009
+Sent shipment: 1010
+All shipments sent successfully.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.857 s
+[INFO] Finished at: 2026-08-22T22:56:51+02:00
+[INFO] ------------------------------------------------------------------------
+
+
+ | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=163 | Route=TEST-163 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=5 ms
+Processed shipment: ID=164 | Route=TEST-164 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=5 ms
+Processed shipment: ID=165 | Route=TEST-165 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=166 | Route=TEST-166 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=5 ms
+Processed shipment: ID=167 | Route=TEST-167 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=168 | Route=TEST-168 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=5 ms
+Processed shipment: ID=169 | Route=TEST-169 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=170 | Route=TEST-170 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=5 ms
+Processed shipment: ID=171 | Route=TEST-171 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=172 | Route=TEST-172 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=2 ms
+Processed shipment: ID=173 | Route=TEST-173 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=174 | Route=TEST-174 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=175 | Route=TEST-175 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=2 ms
+Processed shipment: ID=176 | Route=TEST-176 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=177 | Route=TEST-177 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=178 | Route=TEST-178 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=179 | Route=TEST-179 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=180 | Route=TEST-180 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=181 | Route=TEST-181 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=182 | Route=TEST-182 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=183 | Route=TEST-183 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=5 ms
+Processed shipment: ID=184 | Route=TEST-184 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=185 | Route=TEST-185 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=186 | Route=TEST-186 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=187 | Route=TEST-187 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=188 | Route=TEST-188 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=189 | Route=TEST-189 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=190 | Route=TEST-190 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=191 | Route=TEST-191 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=192 | Route=TEST-192 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=193 | Route=TEST-193 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=5 ms
+Processed shipment: ID=194 | Route=TEST-194 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=195 | Route=TEST-195 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=2 ms
+Processed shipment: ID=196 | Route=TEST-196 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=2 ms
+Processed shipment: ID=197 | Route=TEST-197 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=2 ms
+Processed shipment: ID=198 | Route=TEST-198 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Processed shipment: ID=199 | Route=TEST-199 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=4 ms
+Processed shipment: ID=200 | Route=TEST-200 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=mk.finki.shipments.ProcessingBenchmark.main() | Time=3 ms
+Sequential processing finished in: 751 ms
+
+
+
+
+
+
+
+
+=== PARALLEL PROCESSING ===
+Processed shipment: ID=3 | Route=TEST-3 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=7 | Route=TEST-7 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=5 | Route=TEST-5 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=3 ms
+Processed shipment: ID=1 | Route=TEST-1 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=4 ms
+Processed shipment: ID=4 | Route=TEST-4 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=4 ms
+Processed shipment: ID=2 | Route=TEST-2 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=4 ms
+Processed shipment: ID=6 | Route=TEST-6 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=5 ms
+Processed shipment: ID=8 | Route=TEST-8 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=4 ms
+Processed shipment: ID=9 | Route=TEST-9 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=4 ms
+Processed shipment: ID=10 | Route=TEST-10 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=14 | Route=TEST-14 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=4 ms
+Processed shipment: ID=16 | Route=TEST-16 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=21 | Route=TEST-21 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=12 | Route=TEST-12 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=4 ms
+Processed shipment: ID=11 | Route=TEST-11 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=7 ms
+Processed shipment: ID=20 | Route=TEST-20 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=4 ms
+Processed shipment: ID=13 | Route=TEST-13 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=6 ms
+Processed shipment: ID=15 | Route=TEST-15 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=4 ms
+Processed shipment: ID=17 | Route=TEST-17 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=4 ms
+Processed shipment: ID=18 | Route=TEST-18 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=3 ms
+Processed shipment: ID=25 | Route=TEST-25 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=24 | Route=TEST-24 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=19 | Route=TEST-19 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=4 ms
+Processed shipment: ID=22 | Route=TEST-22 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=23 | Route=TEST-23 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=2 ms
+Processed shipment: ID=33 | Route=TEST-33 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=4 ms
+Processed shipment: ID=28 | Route=TEST-28 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=4 ms
+Processed shipment: ID=30 | Route=TEST-30 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=3 ms
+Processed shipment: ID=29 | Route=TEST-29 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=34 | Route=TEST-34 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=27 | Route=TEST-27 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=3 ms
+Processed shipment: ID=26 | Route=TEST-26 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=37 | Route=TEST-37 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=39 | Route=TEST-39 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=41 | Route=TEST-41 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=36 | Route=TEST-36 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=4 ms
+Processed shipment: ID=35 | Route=TEST-35 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=3 ms
+Processed shipment: ID=31 | Route=TEST-31 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=4 ms
+Processed shipment: ID=32 | Route=TEST-32 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=4 ms
+Processed shipment: ID=43 | Route=TEST-43 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=3 ms
+Processed shipment: ID=42 | Route=TEST-42 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=4 ms
+Processed shipment: ID=40 | Route=TEST-40 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=4 ms
+Processed shipment: ID=38 | Route=TEST-38 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=46 | Route=TEST-46 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=47 | Route=TEST-47 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=45 | Route=TEST-45 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=44 | Route=TEST-44 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=53 | Route=TEST-53 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=4 ms
+Processed shipment: ID=50 | Route=TEST-50 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=4 ms
+Processed shipment: ID=55 | Route=TEST-55 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=52 | Route=TEST-52 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=3 ms
+Processed shipment: ID=51 | Route=TEST-51 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=2 ms
+Processed shipment: ID=49 | Route=TEST-49 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=3 ms
+Processed shipment: ID=48 | Route=TEST-48 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=60 | Route=TEST-60 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=57 | Route=TEST-57 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=59 | Route=TEST-59 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=58 | Route=TEST-58 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=54 | Route=TEST-54 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=5 ms
+Processed shipment: ID=56 | Route=TEST-56 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=4 ms
+Processed shipment: ID=65 | Route=TEST-65 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=3 ms
+Processed shipment: ID=66 | Route=TEST-66 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=61 | Route=TEST-61 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=6 ms
+Processed shipment: ID=64 | Route=TEST-64 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=4 ms
+Processed shipment: ID=63 | Route=TEST-63 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=4 ms
+Processed shipment: ID=62 | Route=TEST-62 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=70 | Route=TEST-70 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=2 ms
+Processed shipment: ID=69 | Route=TEST-69 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=71 | Route=TEST-71 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=4 ms
+Processed shipment: ID=67 | Route=TEST-67 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=68 | Route=TEST-68 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=75 | Route=TEST-75 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=3 ms
+Processed shipment: ID=73 | Route=TEST-73 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=4 ms
+Processed shipment: ID=76 | Route=TEST-76 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=3 ms
+Processed shipment: ID=74 | Route=TEST-74 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=80 | Route=TEST-80 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=2 ms
+Processed shipment: ID=81 | Route=TEST-81 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=2 ms
+Processed shipment: ID=72 | Route=TEST-72 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=85 | Route=TEST-85 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=4 ms
+Processed shipment: ID=83 | Route=TEST-83 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=5 ms
+Processed shipment: ID=87 | Route=TEST-87 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=86 | Route=TEST-86 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=3 ms
+Processed shipment: ID=84 | Route=TEST-84 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=4 ms
+Processed shipment: ID=89 | Route=TEST-89 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=3 ms
+Processed shipment: ID=82 | Route=TEST-82 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=2 ms
+Processed shipment: ID=79 | Route=TEST-79 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=4 ms
+Processed shipment: ID=78 | Route=TEST-78 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=4 ms
+Processed shipment: ID=92 | Route=TEST-92 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=2 ms
+Processed shipment: ID=77 | Route=TEST-77 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=4 ms
+Processed shipment: ID=94 | Route=TEST-94 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=3 ms
+Processed shipment: ID=91 | Route=TEST-91 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=4 ms
+Processed shipment: ID=97 | Route=TEST-97 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=4 ms
+Processed shipment: ID=93 | Route=TEST-93 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=98 | Route=TEST-98 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=5 ms
+Processed shipment: ID=90 | Route=TEST-90 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=88 | Route=TEST-88 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=4 ms
+Processed shipment: ID=101 | Route=TEST-101 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=3 ms
+Processed shipment: ID=100 | Route=TEST-100 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=4 ms
+Processed shipment: ID=99 | Route=TEST-99 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=4 ms
+Processed shipment: ID=96 | Route=TEST-96 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=3 ms
+Processed shipment: ID=95 | Route=TEST-95 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=4 ms
+Processed shipment: ID=108 | Route=TEST-108 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=104 | Route=TEST-104 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=5 ms
+Processed shipment: ID=107 | Route=TEST-107 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=106 | Route=TEST-106 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=2 ms
+Processed shipment: ID=111 | Route=TEST-111 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=4 ms
+Processed shipment: ID=103 | Route=TEST-103 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=3 ms
+Processed shipment: ID=105 | Route=TEST-105 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=2 ms
+Processed shipment: ID=102 | Route=TEST-102 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=3 ms
+Processed shipment: ID=117 | Route=TEST-117 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=4 ms
+Processed shipment: ID=120 | Route=TEST-120 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=2 ms
+Processed shipment: ID=110 | Route=TEST-110 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=5 ms
+Processed shipment: ID=116 | Route=TEST-116 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=115 | Route=TEST-115 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=4 ms
+Processed shipment: ID=114 | Route=TEST-114 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=113 | Route=TEST-113 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=3 ms
+Processed shipment: ID=109 | Route=TEST-109 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=4 ms
+Processed shipment: ID=123 | Route=TEST-123 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=4 ms
+Processed shipment: ID=124 | Route=TEST-124 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=2 ms
+Processed shipment: ID=119 | Route=TEST-119 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=7 ms
+Processed shipment: ID=118 | Route=TEST-118 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=4 ms
+Processed shipment: ID=121 | Route=TEST-121 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=2 ms
+Processed shipment: ID=112 | Route=TEST-112 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=6 ms
+Processed shipment: ID=129 | Route=TEST-129 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=3 ms
+Processed shipment: ID=126 | Route=TEST-126 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=4 ms
+Processed shipment: ID=127 | Route=TEST-127 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=125 | Route=TEST-125 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=2 ms
+Processed shipment: ID=122 | Route=TEST-122 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=5 ms
+Processed shipment: ID=132 | Route=TEST-132 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=3 ms
+Processed shipment: ID=131 | Route=TEST-131 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=4 ms
+Processed shipment: ID=133 | Route=TEST-133 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=128 | Route=TEST-128 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=6 ms
+Processed shipment: ID=135 | Route=TEST-135 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=5 ms
+Processed shipment: ID=140 | Route=TEST-140 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=4 ms
+Processed shipment: ID=139 | Route=TEST-139 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=138 | Route=TEST-138 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=137 | Route=TEST-137 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=136 | Route=TEST-136 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=2 ms
+Processed shipment: ID=130 | Route=TEST-130 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=6 ms
+Processed shipment: ID=147 | Route=TEST-147 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=146 | Route=TEST-146 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=145 | Route=TEST-145 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=5 ms
+Processed shipment: ID=144 | Route=TEST-144 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=3 ms
+Processed shipment: ID=142 | Route=TEST-142 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=4 ms
+Processed shipment: ID=143 | Route=TEST-143 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=2 ms
+Processed shipment: ID=141 | Route=TEST-141 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=4 ms
+Processed shipment: ID=134 | Route=TEST-134 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=5 ms
+Processed shipment: ID=151 | Route=TEST-151 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=148 | Route=TEST-148 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=6 ms
+Processed shipment: ID=150 | Route=TEST-150 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=3 ms
+Processed shipment: ID=149 | Route=TEST-149 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=153 | Route=TEST-153 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=152 | Route=TEST-152 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=154 | Route=TEST-154 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=4 ms
+Processed shipment: ID=159 | Route=TEST-159 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=3 ms
+Processed shipment: ID=158 | Route=TEST-158 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=3 ms
+Processed shipment: ID=157 | Route=TEST-157 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=4 ms
+Processed shipment: ID=156 | Route=TEST-156 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=4 ms
+Processed shipment: ID=162 | Route=TEST-162 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=161 | Route=TEST-161 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=4 ms
+Processed shipment: ID=160 | Route=TEST-160 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=168 | Route=TEST-168 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=3 ms
+Processed shipment: ID=155 | Route=TEST-155 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=5 ms
+Processed shipment: ID=171 | Route=TEST-171 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=4 ms
+Processed shipment: ID=164 | Route=TEST-164 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=5 ms
+Processed shipment: ID=170 | Route=TEST-170 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=169 | Route=TEST-169 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=166 | Route=TEST-166 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=4 ms
+Processed shipment: ID=173 | Route=TEST-173 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=175 | Route=TEST-175 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=3 ms
+Processed shipment: ID=165 | Route=TEST-165 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=4 ms
+Processed shipment: ID=167 | Route=TEST-167 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=3 ms
+Processed shipment: ID=179 | Route=TEST-179 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=163 | Route=TEST-163 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=181 | Route=TEST-181 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=178 | Route=TEST-178 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=174 | Route=TEST-174 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=4 ms
+Processed shipment: ID=183 | Route=TEST-183 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=3 ms
+Processed shipment: ID=177 | Route=TEST-177 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=4 ms
+Processed shipment: ID=176 | Route=TEST-176 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=185 | Route=TEST-185 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=3 ms
+Processed shipment: ID=172 | Route=TEST-172 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=188 | Route=TEST-188 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Processed shipment: ID=187 | Route=TEST-187 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=186 | Route=TEST-186 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=182 | Route=TEST-182 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=3 ms
+Processed shipment: ID=193 | Route=TEST-193 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=4 ms
+Processed shipment: ID=184 | Route=TEST-184 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=3 ms
+Processed shipment: ID=180 | Route=TEST-180 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-5 | Time=4 ms
+Processed shipment: ID=194 | Route=TEST-194 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-12 | Time=3 ms
+Processed shipment: ID=192 | Route=TEST-192 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-1 | Time=3 ms
+Processed shipment: ID=190 | Route=TEST-190 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-8 | Time=4 ms
+Processed shipment: ID=191 | Route=TEST-191 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-11 | Time=3 ms
+Processed shipment: ID=189 | Route=TEST-189 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-6 | Time=3 ms
+Processed shipment: ID=198 | Route=TEST-198 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-4 | Time=2 ms
+Processed shipment: ID=200 | Route=TEST-200 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-2 | Time=2 ms
+Processed shipment: ID=199 | Route=TEST-199 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-9 | Time=2 ms
+Processed shipment: ID=196 | Route=TEST-196 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-10 | Time=3 ms
+Processed shipment: ID=197 | Route=TEST-197 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-7 | Time=3 ms
+Processed shipment: ID=195 | Route=TEST-195 | Skopje -> Belgrade | Weight=500.0 kg | Status=CREATED | Valid=true | Score=500.0 | Thread=pool-5-thread-3 | Time=3 ms
+Parallel processing finished in: 109 ms
+Threads used: 12
+
+----- RESULTS -----
+Shipments: 200
+Sequential time: 752 ms
+Parallel time: 109 ms
+Speedup: 6.90x
+Efficiency: 57.49%
+Threads: 12
+
+=================================
+BENCHMARK FINISHED
+=================================
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.550 s
+[INFO] Finished at: 2026-08-22T23:18:57+02:00
+[INFO] ------------------------------------------------------------------------
+
+PRODUCER DEL
+
+Sent shipment: 1001
+Sent shipment: 1002
+Sent shipment: 1003
+Sent shipment: 1004
+Sent shipment: 1005
+Sent shipment: 1006
+Sent shipment: 1007
+Sent shipment: 1008
+Sent shipment: 1009
+Sent shipment: 1010
+All shipments sent successfully.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.355 s
+[INFO] Finished at: 2026-08-22T23:27:16+02:00
+[INFO] ------------------------------------------------------------------------
+
+
+CONSUMER POSLE PRAKJANJE NA SHIPMENTS
+
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\consumer> mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java "-Dexec.mainClass=mk.finki.shipments.ShipmentConsumer"
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:consumer >---------------------
+[INFO] Building consumer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ consumer ---
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+=================================
+SHIPMENT KAFKA CONSUMER
+=================================
+Waiting for shipments...
+Received shipment from Kafka:
+Partition: 2
+Offset: 19
+Key: MK-SK-001
+---------------------------------
+Received shipment from Kafka:
+Partition: 2
+Offset: 20
+Key: MK-HR-005
+---------------------------------
+Received shipment from Kafka:
+Partition: 2
+Offset: 21
+Key: MK-HU-010
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 18
+Key: MK-GR-002
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 19
+Key: MK-RS-003
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 20
+Key: MK-AL-007
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 24
+Key: DE-MK-004
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 25
+Key: MK-BG-006
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 26
+Key: IT-MK-008
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 27
+Key: MK-AT-009
+---------------------------------
+Shipments received in this batch: 10
+
+=== PARALLEL PROCESSING ===
+Processed shipment: ID=1008 | Route=IT-MK-008 | Milan -> Skopje | Weight=950.0 kg | Status=IN_TRANSIT | Valid=true | Score=1045.0 | Thread=pool-1-thread-9 | Time=193 ms
+Processed shipment: ID=1007 | Route=MK-AL-007 | Skopje -> Tirana | Weight=390.0 kg | Status=DELIVERED | Valid=true | Score=312.0 | Thread=pool-1-thread-6 | Time=192 ms
+Processed shipment: ID=1010 | Route=MK-HU-010 | Skopje -> Budapest | Weight=870.0 kg | Status=CREATED | Valid=true | Score=870.0 | Thread=pool-1-thread-3 | Time=196 ms
+Processed shipment: ID=1003 | Route=MK-RS-003 | Skopje -> Nis | Weight=710.0 kg | Status=IN_TRANSIT | Valid=true | Score=781.0 | Thread=pool-1-thread-5 | Time=188 ms
+Processed shipment: ID=1009 | Route=MK-AT-009 | Skopje -> Vienna | Weight=1100.0 kg | Status=CREATED | Valid=true | Score=1100.0 | Thread=pool-1-thread-10 | Time=192 ms
+Processed shipment: ID=1001 | Route=MK-SK-001 | Skopje -> Belgrade | Weight=520.0 kg | Status=CREATED | Valid=true | Score=520.0 | Thread=pool-1-thread-1 | Time=192 ms
+Processed shipment: ID=1004 | Route=DE-MK-004 | Berlin -> Skopje | Weight=1200.0 kg | Status=CREATED | Valid=true | Score=1200.0 | Thread=pool-1-thread-7 | Time=192 ms
+Processed shipment: ID=1002 | Route=MK-GR-002 | Skopje -> Thessaloniki | Weight=340.0 kg | Status=CREATED | Valid=true | Score=340.0 | Thread=pool-1-thread-4 | Time=195 ms
+Processed shipment: ID=1005 | Route=MK-HR-005 | Skopje -> Zagreb | Weight=450.0 kg | Status=IN_TRANSIT | Valid=true | Score=495.0 | Thread=pool-1-thread-2 | Time=188 ms
+Processed shipment: ID=1006 | Route=MK-BG-006 | Skopje -> Sofia | Weight=680.0 kg | Status=CREATED | Valid=true | Score=680.0 | Thread=pool-1-thread-8 | Time=188 ms
+Parallel processing finished in: 428 ms
+Threads used: 12
+=================================
+
+
+
+
+
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\consumer> mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java "-Dexec.mainClass=mk.finki.shipments.ShipmentConsumer"
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for mk.finki.shipments:consumer:jar:1.0-SNAPSHOT
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.slf4j:slf4j-simple:jar -> duplicate declaration of version 2.0.16 @ line 44, column 13
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:consumer >---------------------
+[INFO] Building consumer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ consumer ---
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+=================================
+SHIPMENT KAFKA CONSUMER
+=================================
+Waiting for shipments...
+Received shipment from Kafka:
+Partition: 2
+Offset: 25
+Key: MK-SK-001
+---------------------------------
+Received shipment from Kafka:
+Partition: 2
+Offset: 26
+Key: MK-HR-005
+---------------------------------
+Received shipment from Kafka:
+Partition: 2
+Offset: 27
+Key: MK-HU-010
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 24
+Key: MK-GR-002
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 25
+Key: MK-RS-003
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 26
+Key: MK-AL-007
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 32
+Key: DE-MK-004
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 33
+Key: MK-BG-006
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 34
+Key: IT-MK-008
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 35
+Key: MK-AT-009
+---------------------------------
+Shipments received in this batch: 10
+
+=== PARALLEL PROCESSING ===
+Processed shipment: ID=1010 | Route=MK-HU-010 | Skopje -> Budapest | Weight=870.0 kg | Status=CREATED | Valid=true | Score=870.0 | Thread=pool-1-thread-3 | Time=192 ms
+Processed shipment: ID=1001 | Route=MK-SK-001 | Skopje -> Belgrade | Weight=520.0 kg | Status=CREATED | Valid=true | Score=520.0 | Thread=pool-1-thread-1 | Time=197 ms
+Processed shipment: ID=1003 | Route=MK-RS-003 | Skopje -> Nis | Weight=710.0 kg | Status=IN_TRANSIT | Valid=true | Score=781.0000000000001 | Thread=pool-1-thread-5 | Time=193 ms
+Processed shipment: ID=1007 | Route=MK-AL-007 | Skopje -> Tirana | Weight=390.0 kg | Status=DELIVERED | Valid=true | Score=312.0 | Thread=pool-1-thread-6 | Time=197 ms
+Processed shipment: ID=1008 | Route=IT-MK-008 | Milan -> Skopje | Weight=950.0 kg | Status=IN_TRANSIT | Valid=true | Score=1045.0 | Thread=pool-1-thread-9 | Time=192 ms
+Processed shipment: ID=1004 | Route=DE-MK-004 | Berlin -> Skopje | Weight=1200.0 kg | Status=CREATED | Valid=true | Score=1200.0 | Thread=pool-1-thread-7 | Time=192 ms
+Processed shipment: ID=1002 | Route=MK-GR-002 | Skopje -> Thessaloniki | Weight=340.0 kg | Status=CREATED | Valid=true | Score=340.0 | Thread=pool-1-thread-4 | Time=197 ms
+Processed shipment: ID=1006 | Route=MK-BG-006 | Skopje -> Sofia | Weight=680.0 kg | Status=CREATED | Valid=true | Score=680.0 | Thread=pool-1-thread-8 | Time=197 ms
+Processed shipment: ID=1005 | Route=MK-HR-005 | Skopje -> Zagreb | Weight=450.0 kg | Status=IN_TRANSIT | Valid=true | Score=495.00000000000006 | Thread=pool-1-thread-2 | Time=193 ms
+Processed shipment: ID=1009 | Route=MK-AT-009 | Skopje -> Vienna | Weight=1100.0 kg | Status=CREATED | Valid=true | Score=1100.0 | Thread=pool-1-thread-10 | Time=192 ms
+
+----- PARALLEL RESULTS -----
+Shipments: 10
+Valid shipments: 10
+Invalid shipments: 0
+Total processing time: 525 ms
+Average processing time: 194.20 ms
+Throughput: 19.05 shipments/sec
+Threads used: 12
+Thread pool size: 12
+============================
+=================================
+
+
+
+PO SEQUENTIALPROCESOR
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\consumer> mvn org.codehaus.mojo:exec-maven-plugin:3.5.0:java "-Dexec.mainClass=mk.finki.shipments.ShipmentConsumer"
+[INFO] Scanning for projects...
+[WARNING] 
+[WARNING] Some problems were encountered while building the effective model for mk.finki.shipments:consumer:jar:1.0-SNAPSHOT
+[WARNING] 'dependencies.dependency.(groupId:artifactId:type:classifier)' must be unique: org.slf4j:slf4j-simple:jar -> duplicate declaration of version 2.0.16 @ line 44, column 13
+[WARNING] 
+[WARNING] It is highly recommended to fix these problems because they threaten the stability of your build.
+[WARNING] 
+[WARNING] For this reason, future Maven versions might no longer support building such malformed projects.
+[WARNING] 
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:consumer >---------------------
+[INFO] Building consumer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ consumer ---
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+=================================
+SHIPMENT KAFKA CONSUMER
+=================================
+Waiting for shipments...
+Received shipment from Kafka:
+Partition: 2
+Offset: 31
+Key: MK-SK-001
+---------------------------------
+Received shipment from Kafka:
+Partition: 2
+Offset: 32
+Key: MK-HR-005
+---------------------------------
+Received shipment from Kafka:
+Partition: 2
+Offset: 33
+Key: MK-HU-010
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 30
+Key: MK-GR-002
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 31
+Key: MK-RS-003
+---------------------------------
+Received shipment from Kafka:
+Partition: 1
+Offset: 32
+Key: MK-AL-007
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 40
+Key: DE-MK-004
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 41
+Key: MK-BG-006
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 42
+Key: IT-MK-008
+---------------------------------
+Received shipment from Kafka:
+Partition: 0
+Offset: 43
+Key: MK-AT-009
+---------------------------------
+Shipments received in this batch: 10
+
+=== SEQUENTIAL PROCESSING ===
+Processed shipment: ID=1001 | Route=MK-SK-001 | Skopje -> Belgrade | Weight=520.0 kg | Status=CREATED | Valid=true | Score=520.0 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=186 ms
+Processed shipment: ID=1005 | Route=MK-HR-005 | Skopje -> Zagreb | Weight=450.0 kg | Status=IN_TRANSIT | Valid=true | Score=495.00000000000006 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=115 ms
+Processed shipment: ID=1010 | Route=MK-HU-010 | Skopje -> Budapest | Weight=870.0 kg | Status=CREATED | Valid=true | Score=870.0 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=109 ms
+Processed shipment: ID=1002 | Route=MK-GR-002 | Skopje -> Thessaloniki | Weight=340.0 kg | Status=CREATED | Valid=true | Score=340.0 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=108 ms
+Processed shipment: ID=1003 | Route=MK-RS-003 | Skopje -> Nis | Weight=710.0 kg | Status=IN_TRANSIT | Valid=true | Score=781.0000000000001 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=108 ms
+Processed shipment: ID=1007 | Route=MK-AL-007 | Skopje -> Tirana | Weight=390.0 kg | Status=DELIVERED | Valid=true | Score=312.0 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=109 ms
+Processed shipment: ID=1004 | Route=DE-MK-004 | Berlin -> Skopje | Weight=1200.0 kg | Status=CREATED | Valid=true | Score=1200.0 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=106 ms
+Processed shipment: ID=1006 | Route=MK-BG-006 | Skopje -> Sofia | Weight=680.0 kg | Status=CREATED | Valid=true | Score=680.0 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=111 ms
+Processed shipment: ID=1008 | Route=IT-MK-008 | Milan -> Skopje | Weight=950.0 kg | Status=IN_TRANSIT | Valid=true | Score=1045.0 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=109 ms
+Processed shipment: ID=1009 | Route=MK-AT-009 | Skopje -> Vienna | Weight=1100.0 kg | Status=CREATED | Valid=true | Score=1100.0 | Thread=mk.finki.shipments.ShipmentConsumer.main() | Time=109 ms
+Sequential processing finished in: 1379 ms
+
+=== PARALLEL PROCESSING ===
+Processed shipment: ID=1008 | Route=IT-MK-008 | Milan -> Skopje | Weight=950.0 kg | Status=IN_TRANSIT | Valid=true | Score=1045.0 | Thread=pool-1-thread-9 | Time=101 ms
+Processed shipment: ID=1005 | Route=MK-HR-005 | Skopje -> Zagreb | Weight=450.0 kg | Status=IN_TRANSIT | Valid=true | Score=495.00000000000006 | Thread=pool-1-thread-2 | Time=102 ms
+Processed shipment: ID=1010 | Route=MK-HU-010 | Skopje -> Budapest | Weight=870.0 kg | Status=CREATED | Valid=true | Score=870.0 | Thread=pool-1-thread-3 | Time=102 ms
+Processed shipment: ID=1006 | Route=MK-BG-006 | Skopje -> Sofia | Weight=680.0 kg | Status=CREATED | Valid=true | Score=680.0 | Thread=pool-1-thread-8 | Time=101 ms
+Processed shipment: ID=1004 | Route=DE-MK-004 | Berlin -> Skopje | Weight=1200.0 kg | Status=CREATED | Valid=true | Score=1200.0 | Thread=pool-1-thread-7 | Time=101 ms
+Processed shipment: ID=1007 | Route=MK-AL-007 | Skopje -> Tirana | Weight=390.0 kg | Status=DELIVERED | Valid=true | Score=312.0 | Thread=pool-1-thread-6 | Time=102 ms
+Processed shipment: ID=1003 | Route=MK-RS-003 | Skopje -> Nis | Weight=710.0 kg | Status=IN_TRANSIT | Valid=true | Score=781.0000000000001 | Thread=pool-1-thread-5 | Time=102 ms
+Processed shipment: ID=1001 | Route=MK-SK-001 | Skopje -> Belgrade | Weight=520.0 kg | Status=CREATED | Valid=true | Score=520.0 | Thread=pool-1-thread-1 | Time=102 ms
+Processed shipment: ID=1002 | Route=MK-GR-002 | Skopje -> Thessaloniki | Weight=340.0 kg | Status=CREATED | Valid=true | Score=340.0 | Thread=pool-1-thread-4 | Time=102 ms
+Processed shipment: ID=1009 | Route=MK-AT-009 | Skopje -> Vienna | Weight=1100.0 kg | Status=CREATED | Valid=true | Score=1100.0 | Thread=pool-1-thread-10 | Time=101 ms
+
+----- PARALLEL RESULTS -----
+Shipments: 10
+Valid shipments: 10
+Invalid shipments: 0
+Total processing time: 112 ms
+Average processing time: 101.60 ms
+Throughput: 89.29 shipments/sec
+Threads used: 12
+Thread pool size: 12
+============================
+=================================
+
+
+
+
+IZVESTAI ZA SEQUENTIAL I PARRALEL ZA 2020
+
+
+
+
+
+Chitanje na izvestai od 2020
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\producer> mvn exec:java "-Dexec.mainClass=mk.finki.shipments.AllReportsTest"
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:producer >---------------------
+[INFO] Building producer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ producer ---
+
+=================================
+LOADING 2020 REPORTS
+=================================
+Reports found: 390
+2026-08-24T10:35:18.606673600Z mk.finki.shipments.AllReportsTest.main() ERRORLog4j API could not find a logging provider.
+Izvestaj - 01.01.2020.xls -> 2 records
+Izvestaj - 02.01.2020.xls -> 3 records
+Izvestaj - 03.01.2020.xls -> 6 records
+Izvestaj - 04.01.2020.xls -> 5 records
+Izvestaj - 05.01.2020.xls -> 5 records
+.........
+Izvestaj - 30.12.2020.xls -> 17 records
+Izvestaj - 31.12.2020.xls -> 7 records
+Mesecen Izvestaj za Dneven Promet DEKEMVRI 2020 (2).xls -> 30 records
+Mesecen Izvestaj za Dneven Promet DEKEMVRI 2020.xls -> 30 records
+---------------------------------
+Total records loaded: 5730
+=================================
+
+=================================
+ALL REPORTS TEST
+=================================
+Total records: 5730
+Loading time: 5292 ms
+
+First records:
+1. ShipmentRecord{date='01.01.2020', carrier='', goods='', exporter='', exporterCountry='', importer='', importerCountry='', declarationType='', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+2. ShipmentRecord{date='01.01.2020', carrier='', goods='', exporter='', exporterCountry='', importer='', importerCountry='', declarationType='0', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+3. ShipmentRecord{date='02.01.2020', carrier='Mdr Transport  Bogdanci', goods='igracki', exporter='Sigal DiametamorGrcija', exporterCountry='', importer='Atlantik FM  Skopje', importerCountry='', declarationType='607990T9', declarationNumber='', revenueMKD=600.0, revenueEUR=0.0}
+4. ShipmentRecord{date='02.01.2020', carrier='', goods='', exporter='', exporterCountry='', importer='', importerCountry='', declarationType='', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+5. ShipmentRecord{date='02.01.2020', carrier='', goods='', exporter='', exporterCountry='', importer='', importerCountry='', declarationType='1', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+6. ShipmentRecord{date='03.01.2020', carrier='Tehno transport Srebrenica Bih', goods='portokali', exporter='Best fruit Grcija', exporterCountry='', importer='Merfruit Brcko Bih', importerCountry='', declarationType='608357T4', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+7. ShipmentRecord{date='03.01.2020', carrier='Ino prevoz Nis', goods='aditivi', exporter='Geohelas Grcija', exporterCountry='', importer='Vitafor balkan Belgrad', importerCountry='', declarationType='608613T1', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+8. ShipmentRecord{date='03.01.2020', carrier='Ino prevoz Nis', goods='pesok za domasni milenici', exporter='GeohelasGrcija', exporterCountry='', importer='M&j trade Belgrad', importerCountry='', declarationType='608626T3', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+9. ShipmentRecord{date='03.01.2020', carrier='Nala trans Bih', goods='portokali', exporter='Alex Grcija', exporterCountry='', importer='Jase trade Brcko Bih', importerCountry='', declarationType='608648T0', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+10. ShipmentRecord{date='03.01.2020', carrier='', goods='', exporter='', exporterCountry='', importer='', importerCountry='', declarationType='', declarationNumber='', revenueMKD=0.0, revenueEUR=0.0}
+
+
+
+
+PARTITIONS OD KAFKA 
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing\producer> mvn exec:java "-Dexec.mainClass=mk.finki.shipments.ShipmentKafkaProducerTest"
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< mk.finki.shipments:producer >---------------------
+[INFO] Building producer 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.5.0:java (default-cli) @ producer ---
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Sent shipment | key=02.01.2020-Mdr Transport Bogdanci-Atlantik FM Skopje | partition=0 | offset=44
+Sent shipment | key=03.01.2020-Tehno transport Srebrenica Bih-Merfruit Brcko Bih | partition=1 | offset=33
+Sent shipment | key=03.01.2020-Ino prevoz Nis-Vitafor balkan Belgrad | partition=1 | offset=34
+Kafka test finished.
+
+PS C:\Users\Marija\OneDrive\Desktop\ShipmentDataProcessing> docker exec kafka kafka-topics --bootstrap-server localhost:9092 --describe --topic shipments.raw
+Topic: shipments.raw    TopicId: P7S7BWOpRZq_qr7fDIbdjA        PartitionCount: 3      ReplicationFactor: 1    Configs: 
+        Topic: shipments.raw    Partition: 0   Leader: 1       Replicas: 1   Isr: 1
+        Topic: shipments.raw    Partition: 1   Leader: 1       Replicas: 1   Isr: 1
+        Topic: shipments.raw    Partition: 2   Leader: 1       Replicas: 1   Isr: 1
+
+SEQUENTIAL VS PARRALEL
+
+----- SEQUENTIAL RESULTS -----
+Shipments: 500
+Valid shipments: 500
+Invalid shipments: 0
+Total processing time: 54410 ms
+Throughput: 9.19 shipments/sec
+Threads used: 1
+==============================
+
+----- PARALLEL RESULTS -----
+Shipments: 500
+Valid shipments: 500
+Invalid shipments: 0
+Total processing time: 4585 ms
+Throughput: 109.05 shipments/sec
+Threads used: 12
+============================
+
+========== COMPARISON ==========
+Sequential time: 54410 ms
+Parallel time: 4585 ms
+Speedup: 11.87x
+================================
+
+Received batch: 500 shipments
+
+
+
+EXP2 SEARCHING na ist nacin moze i po broj na kamion i da se najde dali e izlezen od drzavata
+=================================
+ROUTE SEARCH BENCHMARK
+=================================
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.  
+Reading shipments from Kafka...  
+  
+Total shipments loaded: 26001  
+  
+Searching route: ->  
+  
+===== SEQUENTIAL ROUTE SEARCH =====  
+Route: ->  
+Shipments searched: 26001  
+Matches found: 752  
+Search time: 7 ms  
+===================================  
+  
+===== PARALLEL ROUTE SEARCH =====  
+Route: ->  
+Shipments searched: 26001  
+Matches found: 752  
+Search time: 4 ms  
+Threads used: 12  
+=================================  
+  
+========== SEARCH COMPARISON ==========  
+Route: ->  
+Total shipments: 26001  
+Sequential matches: 752  
+Parallel matches: 752  
+Sequential time: 11 ms  
+Parallel time: 6 ms  
+Speedup: 1.83x  
+ 
+
+mockup dashboard, poveke vlez na kamioni, 
+
